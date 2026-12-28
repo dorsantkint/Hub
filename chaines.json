@@ -1,40 +1,48 @@
 [
  {
+  "id": "clemquicourt",
   "nom": "Clem Qui Court",
   "url": "https://www.youtube.com/@clemquicourt",
   "niveau": "toujours"
  },
  {
+  "id": "lemondefr",
   "nom": "Le Monde",
   "url": "https://www.youtube.com/@lemondefr",
   "niveau": "toujours"
  },
  {
+  "id": "leparisien",
   "nom": "Le Parisien",
   "url": "https://www.youtube.com/@leparisien",
   "niveau": "toujours"
  },
  {
+  "id": "lesechostv",
   "nom": "Les Echos",
   "url": "https://www.youtube.com/@lesechostv",
   "niveau": "toujours"
  },
  {
+  "id": "mariuschasse",
   "nom": "Marius Chasse",
   "url": "https://www.youtube.com/@mariuschasse",
   "niveau": "toujours"
  },
  {
+  "id": "surlefront",
   "nom": "Sur le front",
   "url": "https://www.youtube.com/channel/UClGvEUx13urexHOyrGpAqMA",
   "niveau": "toujours"
  },
  {
+  "id": "sylvainlyve",
   "nom": "Sylvain Lyve",
   "url": "https://www.youtube.com/@SylvainLyve",
   "niveau": "toujours"
  },
  {
+  "id": "winteractivity",
   "nom": "Winteractivity",
   "url": "https://www.youtube.com/@WINTERACTIVITY",
   "niveau": "toujours"

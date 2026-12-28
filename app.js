@@ -11,14 +11,15 @@ if(t.jour!==today())t={jour:today(),sec:0};
 const day=p=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(p.date);if(!m)return'';const d=new Date(+m[1],m[2]-1,+m[3]),o=p.approx?{month:'long',year:'numeric'}:{day:'numeric',month:'long'};if(!p.approx&&d.getFullYear()!==new Date().getFullYear())o.year='numeric';return d.toLocaleDateString('fr-BE',o)};
 const flat=x=>String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
 let ch=[],masq=new Set(get('fil-masq',[]));
-const paused=p=>masq.has(flat(p.source));
+const chaine=p=>{const x=flat(p.source);return ch.find(c=>flat(c.nom)===x||c.id===x)};
+const paused=p=>{const c=chaine(p);return!!c&&masq.has(flat(c.nom))};
 const byDate=(a,b)=>String(b.date).localeCompare(String(a.date));
 const uniq=l=>{const s=new Set();return l.filter(p=>!s.has(p.url)&&s.add(p.url))};
 const norme=p=>p.type==='article'&&OLD[p.sujet]?{...p,sujet:OLD[p.sujet]}:p;
 const pool=k=>uniq(all.map(norme).filter(p=>p.type==='video'||NEWS.includes(p.sujet))).filter(p=>p.type===k&&!(k==='video'&&paused(p))).sort(byDate);
 const find=i=>[...all,...kept].find(p=>p.id===i);
 function card(p){const k=S[p.sujet]?p.sujet:'geopolitique',vid=p.type==='video',kp=kept.some(x=>x.id===p.id),d=day(p);
-return `<article><div class="who">${Visuels.mini(p.visuel,k,p.id)}<div><b>${esc(p.source)}</b><small>${S[k][0]}${d?', '+d:''}${p.duree?', '+esc(p.duree):''}</small></div></div><a class="art" data-o="${esc(p.id)}" href="${url(p.url)}" target="_blank" rel="noopener"><svg viewBox="0 0 390 320" aria-hidden="true">${Visuels.dessin(p.visuel,k,p.id,vid)}</svg><h3>${esc(p.titre)}</h3></a><p class="txt">${esc(p.resume)}</p><div class="act"><a class="go" data-o="${esc(p.id)}" href="${url(p.url)}" target="_blank" rel="noopener">${vid?'Regarder':"Lire l'article"}</a>${vid?`<button class="keep" data-s="${esc(p.id)}">Déjà vue</button>`:''}<button class="keep" data-k="${esc(p.id)}" aria-pressed="${kp}">${kp?'Gardé':'Garder'}</button></div></article>`}
+return `<article><div class="who">${Visuels.mini(p.visuel,k,p.id)}<div><b>${esc(vid&&chaine(p)?.nom||p.source)}</b><small>${S[k][0]}${d?', '+d:''}${p.duree?', '+esc(p.duree):''}</small></div></div><a class="art" data-o="${esc(p.id)}" href="${url(p.url)}" target="_blank" rel="noopener"><svg viewBox="0 0 390 320" aria-hidden="true">${Visuels.dessin(p.visuel,k,p.id,vid)}</svg><h3>${esc(p.titre)}</h3></a><p class="txt">${esc(p.resume)}</p><div class="act"><a class="go" data-o="${esc(p.id)}" href="${url(p.url)}" target="_blank" rel="noopener">${vid?'Regarder':"Lire l'article"}</a>${vid?`<button class="keep" data-s="${esc(p.id)}">Déjà vue</button>`:''}<button class="keep" data-k="${esc(p.id)}" aria-pressed="${kp}">${kp?'Gardé':'Garder'}</button></div></article>`}
 function news(){$('chips').innerHTML=NEWS.map(k=>`<button id="t-${k}" data-t="${k}" aria-pressed="${!off.includes(k)}">${S[k][0]}</button>`).join('');
 const l=pool('article').filter(p=>!off.includes(p.sujet));
 $('news').innerHTML=l.map(card).join('')||'<p class="msg">Aucun article pour ces sujets. Réactive un sujet ci-dessus.</p>'}
