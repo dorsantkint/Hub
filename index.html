@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'self';font-src 'self';img-src 'self';connect-src 'self';manifest-src 'self';worker-src 'self';base-uri 'none';form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Hub</title>
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#131217" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="Hub">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="app.css"></head><body>
+<header><div><div class="top"><h1>Hub</h1><span id="left"></span></div><div id="bar" aria-hidden="true"><i></i></div></div></header>
+<main>
+<section id="infos" aria-label="Infos">
+<div id="chips" role="group" aria-label="Sujets"></div>
+<div id="news"><p class="msg">Chargement du fil…</p></div>
+<div class="src"><p>Les articles de ces journaux ne peuvent pas entrer dans le fil. Ouvre-les directement :</p><div><a href="https://www.lemonde.fr/" target="_blank" rel="noopener">Le Monde</a><a href="https://www.lefigaro.fr/" target="_blank" rel="noopener">Le Figaro</a><a href="https://www.lesechos.fr/" target="_blank" rel="noopener">Les Echos</a><a href="https://www.lesoir.be/" target="_blank" rel="noopener">Le Soir</a><a href="https://www.tijd.be/" target="_blank" rel="noopener">De Tijd</a><a href="https://www.lecho.be/" target="_blank" rel="noopener">L'Echo</a></div></div>
+</section>
+<section id="youtube" aria-label="YouTube" hidden>
+<div class="h"><h2>Vidéos du jour</h2><a class="lk" href="#chaines">Mes chaînes</a></div><p class="msg" id="vmsg" role="status"></p><div id="vids"></div>
+<div class="end"><h2>C'est fini.</h2><p>Pas d'autre vidéo aujourd'hui. Les prochaines arrivent demain.</p></div>
+</section>
+<section id="chaines" aria-label="Mes chaînes" hidden>
+<div class="h"><h2>Mes chaînes</h2><a class="lk" href="#youtube">Retour aux vidéos</a></div>
+<p class="lead">Masque une chaîne pour ne plus voir ses vidéos. Pour en ajouter ou en retirer une, demande à Claude.</p>
+<div id="chs"></div>
+</section>
+<section id="gardes" aria-label="Gardés" hidden><div id="kept"></div></section>
+</main>
+<nav aria-label="Fils"><div><a href="#infos">Infos</a><a href="#youtube">YouTube</a><a href="#gardes">Gardés</a></div></nav>
+<div id="stop" role="alertdialog" aria-labelledby="st" hidden><h2 id="st" tabindex="-1">30 minutes, c'est tout pour aujourd'hui.</h2><p>Le fil se rouvre à minuit. Pose ton téléphone, il n'y a rien d'urgent ici.</p></div>
+<script src="visuels.js"></script>
+<script src="app.js"></script>
+</body></html>

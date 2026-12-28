@@ -1,0 +1,989 @@
+[
+{
+"id": "f24-cuba-histoire",
+"sujet": "geopolitique",
+"type": "article",
+"source": "France 24",
+"date": "2026-12-28",
+"titre": "Cuba et les États-Unis : une histoire de tensions",
+"resume": "De la révolution de 1959 à l'embargo, plus de six décennies de pressions pour comprendre l'attaque de lundi.",
+"url": "https://www.france24.com/fr/am%C3%A9riques/20261228-cuba-et-les-%C3%A9tats-unis-de-la-r%C3%A9volution-de-1959-%C3%A0-l-embargo-une-histoire-de-tensions",
+"visuel": {
+"decor": "mer",
+"objets": [
+"drapeaux",
+"paquebot"
+]
+}
+},
+{
+"id": "bt-25-milliards",
+"sujet": "economie",
+"type": "article",
+"source": "The Brussels Times",
+"date": "2026-12-25",
+"titre": "Comment la Belgique pourrait trouver 25 milliards",
+"resume": "L'OCDE propose des économies et de nouvelles recettes pour réduire le déficit d'ici 2035. En anglais.",
+"url": "https://www.brusselstimes.com/belgium/2463700/staff-pensions-and-taxes-how-belgium-could-find-e25-billion",
+"visuel": {
+"decor": "ville",
+"objets": [
+"parlement",
+"piece"
+]
+}
+},
+{
+"id": "letemps-on",
+"sujet": "economie",
+"type": "article",
+"source": "Le Temps",
+"date": "2026-12-24",
+"titre": "Les chaussures On et leur croix suisse « made in Asia »",
+"resume": "Le succès de la marque zurichoise a relancé le débat sur l'usage du drapeau suisse, jusqu'au parlement.",
+"url": "https://www.letemps.ch/economie/entreprises/la-petite-croix-suisse-made-in-asia-qui-a-mis-les-chaussures-zurichoises-on-sur-la-table-du-parlement",
+"visuel": {
+"decor": "montagne",
+"objets": [
+"coureur",
+"drapeaux"
+]
+}
+},
+{
+"id": "vrt-faillites",
+"sujet": "economie",
+"type": "article",
+"source": "VRT NWS",
+"date": "2026-12-24",
+"titre": "Faillites en Belgique : près de 11 800 cette année",
+"resume": "Un record selon Unizo, avec environ 29 500 emplois perdus. En néerlandais.",
+"url": "https://www.vrt.be/vrtnws/nl/2026/12/24/unizo/",
+"visuel": {
+"decor": "ville",
+"objets": [
+"baisse",
+"immeubles"
+]
+}
+},
+{
+"id": "hollywood-ia",
+"sujet": "culture",
+"type": "article",
+"source": "Boursorama",
+"date": "2026-12-28",
+"titre": "Hollywood s'ouvre peu à peu à l'IA",
+"resume": "Après le rejet, les exemples se multiplient : un film recrée même l'acteur Val Kilmer par intelligence artificielle.",
+"url": "https://boursorama.com/actualite-economique/actualites/apres-le-rejet-primaire-hollywood-s-ouvre-peu-a-peu-a-l-ia-6bf9aca5a5b38f5e7d430861c25492f3",
+"visuel": {
+"decor": "scene",
+"objets": [
+"cinema",
+"robot"
+]
+}
+},
+{
+"id": "ue-retenue-cuba",
+"sujet": "geopolitique",
+"type": "article",
+"source": "La Libre",
+"date": "2026-12-28",
+"titre": "Cuba : l'UE appelle à « la plus grande retenue »",
+"resume": "Après les frappes américaines, les dirigeants européens demandent le respect du droit international. Donald Trump, lui, maintient la pression.",
+"url": "https://www.lalibre.be/international/amerique/2026/12/28/les-etats-unis-passent-a-laction-contre-cuba-une-frappe-de-precision-a-ete-menee-declare-trump-CLTXSUZXZ5ESJKZBSZT7BVUEY4/",
+"visuel": {
+"decor": "ciel",
+"objets": [
+"drapeaux"
+]
+}
+},
+{
+"id": "licenciements-ia",
+"sujet": "technologie",
+"type": "article",
+"source": "Clubic",
+"date": "2026-12-28",
+"titre": "Licenciements liés à l'IA : l'Irlande en tête",
+"resume": "Dans ce classement, un salarié de la tech irlandaise sur 157 aurait perdu son poste à cause de l'IA en 2026.",
+"url": "https://clubic.com/actualite-645985-licenciements-lies-a-l-ia-en-2026-les-pays-les-plus-touches-reveles.html",
+"visuel": {
+"decor": "ville",
+"objets": [
+"robot",
+"gens"
+]
+}
+},
+{
+"id": "wall-street-puces",
+"sujet": "economie",
+"type": "article",
+"source": "Boursorama",
+"date": "2026-12-28",
+"titre": "Wall Street ouvre en baisse",
+"resume": "Les valeurs technologiques reculent : une loi américaine doit limiter l'exportation de puces d'IA vers la Chine.",
+"url": "https://www.boursorama.com/bourse/actualites/wall-street-ouvre-en-baisse-craintes-sur-le-commerce-de-puces-1aef8f8ce2d163a8a6f2927ad4e0ed32",
+"visuel": {
+"decor": "ville",
+"objets": [
+"puce",
+"baisse"
+]
+}
+},
+{
+"id": "citadelle-seduit",
+"sujet": "sport",
+"type": "article",
+"source": "L'Avenir",
+"date": "2026-12-28",
+"titre": "Cyclo-cross : la Citadelle de Namur a encore séduit",
+"resume": "Le lendemain de la course, les échos venus de Namur, de Flandre et d'ailleurs sont enthousiastes.",
+"url": "https://www.lavenir.net/regions/namur/sports/2026/12/28/cyclo-cross-namur-la-citadelle-a-encore-seduit-5K67QMDPSBDVPCOOLJBFSSEZCU/",
+"visuel": {
+"decor": "foret",
+"objets": [
+"velo",
+"gens"
+]
+}
+},
+{
+"id": "cuba-rupture",
+"sujet": "geopolitique",
+"type": "article",
+"source": "L'Avenir",
+"date": "2026-12-28",
+"titre": "Cuba rompt ses relations avec les États-Unis",
+"resume": "L'annonce du ministre cubain des Affaires étrangères suit les frappes américaines sur des installations militaires et navales à La Havane.",
+"url": "https://www.lavenir.net/actu/monde/2026/12/28/cuba-annonce-rompre-ses-relations-diplomatiques-avec-les-etats-unis-apres-lattaque-americaine-du-cote-de-la-havane-MVRABDLOQVGMHGYLHVBWH5FCFQ/",
+"visuel": {
+"decor": "mer",
+"objets": [
+"port",
+"fumee"
+]
+}
+},
+{
+"id": "victoires-2026",
+"sujet": "sciences",
+"type": "article",
+"source": "Euronews",
+"date": "2026-12-28",
+"titre": "2026 a aussi eu ses bonnes nouvelles pour la nature",
+"resume": "Un cadre juridique pour la haute mer, une déforestation au plus bas en Amazonie : le bilan des avancées de l'année.",
+"url": "https://fr.euronews.com/2026/12/28/en-2026-les-energies-renouvelables-et-la-faune-signent-des-victoires-majeures",
+"visuel": {
+"decor": "mer",
+"objets": [
+"tortue",
+"eoliennes"
+]
+}
+},
+{
+"id": "bel20-noel",
+"sujet": "economie",
+"type": "article",
+"source": "Testachats Invest",
+"date": "2026-12-28",
+"titre": "Le Bel 20 a pris 2,7 % la semaine de Noël",
+"resume": "Toutes ses valeurs ont monté, sauf Azelis. L'indice n'était plus qu'à 1,2 % de son record de début décembre.",
+"url": "https://www.test-achats.be/invest/investir/marches-et-devises/articles/2026/12/semaine-bourses-europe-tient-tete-aux-etats-unis",
+"visuel": {
+"decor": "ville",
+"objets": [
+"hausse",
+"piece"
+]
+}
+},
+{
+"id": "fwb-cyber",
+"sujet": "technologie",
+"type": "article",
+"source": "RTBF",
+"date": "2026-12-28",
+"titre": "Cyberincident majeur à la Fédération Wallonie-Bruxelles",
+"resume": "Détecté dimanche, il rend plusieurs services en ligne indisponibles ou difficiles d'accès. Les équipes informatiques de l'ETNIC sont mobilisées.",
+"url": "https://www.rtbf.be/article/la-federation-wallonie-bruxelles-touchee-par-un-incident-majeur-de-cybersecurite-11835172",
+"visuel": {
+"decor": "interieur",
+"objets": [
+"ordinateur",
+"cadenas"
+]
+}
+},
+{
+"id": "paris-match-archives",
+"sujet": "culture",
+"type": "article",
+"source": "France Info",
+"date": "2026-12-28",
+"titre": "Dans la chambre aux trésors de Paris Match",
+"resume": "Quinze millions de photos, dont beaucoup n'ont jamais été publiées. Visite des archives.",
+"url": "https://www.franceinfo.fr/culture/15-millions-de-photos-brigitte-bardot-lady-diana-decouvrez-les-tresors-des-archives-de-paris-match_8346374.html",
+"visuel": {
+"decor": "interieur",
+"objets": [
+"tableau",
+"camera"
+]
+}
+},
+{
+"id": "wapo-democrats-cuba",
+"sujet": "geopolitique",
+"type": "article",
+"source": "Washington Post",
+"date": "2026-12-28",
+"titre": "Cuba : les démocrates veulent contrôler Trump",
+"resume": "Ils prennent la majorité au Congrès dans moins d'une semaine et contestent la légalité des frappes. En anglais.",
+"url": "https://www.washingtonpost.com/politics/2026/12/27/democrats-poised-control-congress-pledge-check-trump-cuba/",
+"visuel": {
+"decor": "ciel",
+"objets": [
+"parlement"
+]
+}
+},
+{
+"id": "ia-bilan-2026",
+"sujet": "technologie",
+"type": "article",
+"source": "Quartz",
+"date": "2026-12-28",
+"titre": "L'IA en 2026 : des maths résolues, des virus inventés",
+"resume": "Le bilan d'une année, et les doutes sur sa capacité à casser le chiffrement qui protège tes comptes.",
+"url": "https://fr.qz.com/ai-helped-solve-math-problems-invent-viruses-122826",
+"visuel": {
+"decor": "interieur",
+"objets": [
+"microscope",
+"robot"
+]
+}
+},
+{
+"id": "cac-treve",
+"sujet": "economie",
+"type": "article",
+"source": "Boursorama",
+"date": "2026-12-28",
+"titre": "Le bruit des bombes, le silence des marchés",
+"resume": "Paris reste presque immobile malgré Cuba. Le Brent, lui, gagne 1,4 % à la mi-journée.",
+"url": "https://www.boursorama.com/bourse/actualites/le-bruit-des-bombes-le-silence-des-marches-e6398cac3f62c7a241c6da12dd947399",
+"visuel": {
+"decor": "interieur",
+"objets": [
+"piece",
+"baril"
+]
+}
+},
+{
+"id": "van-aert-namur",
+"sujet": "sport",
+"type": "article",
+"source": "RTBF",
+"date": "2026-12-27",
+"titre": "Une chute, puis le triomphe de Wout van Aert à Namur",
+"resume": "C'est sa première victoire en cyclo-cross depuis janvier 2025, devant Del Grosso et Verstrynge.",
+"url": "https://www.rtbf.be/article/une-chute-et-puis-un-triomphe-wout-van-aert-s-impose-sur-le-cyclocross-de-namur-11835104",
+"visuel": {
+"decor": "sentier",
+"objets": [
+"velo",
+"medaille"
+]
+}
+},
+{
+"id": "iss-pompe",
+"sujet": "sciences",
+"type": "article",
+"source": "RTBF",
+"date": "2026-12-27",
+"titre": "ISS : une troisième sortie dans l'espace sera nécessaire",
+"resume": "Six heures dehors ont permis de dégager la pompe de refroidissement en panne. Il reste à finir la réparation.",
+"url": "https://www.rtbf.be/article/iss-une-troisieme-sortie-spatiale-necessaire-pour-achever-les-reparations-11835167",
+"visuel": {
+"decor": "espace",
+"objets": [
+"astronaute"
+]
+}
+},
+{
+"id": "taxe-avion-2027",
+"sujet": "economie",
+"type": "article",
+"source": "RTBF",
+"date": "2026-12-27",
+"titre": "Avion : la taxe d'embarquement passe à 7 euros",
+"resume": "Dès le 1er janvier, elle augmente de 2 euros par billet pour les vols de 500 à 3 500 km au départ de la Belgique. Réactions à Charleroi.",
+"url": "https://www.rtbf.be/article/des-2027-une-nouvelle-taxe-s-appliquera-sur-certains-billet-d-avion-au-depart-de-la-belgique-reactions-a-l-aeroport-de-charleroi-11835112",
+"visuel": {
+"decor": "ciel",
+"objets": [
+"avion",
+"piece"
+]
+}
+},
+{
+"id": "boisserie",
+"sujet": "culture",
+"type": "article",
+"source": "France Info",
+"date": "2026-12-27",
+"titre": "La maison du général de Gaulle classée monument historique",
+"resume": "La Boisserie, à Colombey-les-Deux-Églises, est désormais protégée, avec l'accord de ses petits-enfants.",
+"url": "https://www.franceinfo.fr/culture/patrimoine/l-ancienne-maison-du-general-de-gaulle-classee-monument-historique_8345969.html",
+"visuel": {
+"decor": "champ",
+"objets": [
+"arbre",
+"drapeaux"
+]
+}
+},
+{
+"id": "serbie-president",
+"sujet": "geopolitique",
+"type": "article",
+"source": "RTBF",
+"date": "2026-12-27",
+"titre": "Serbie : le candidat des étudiants élu président",
+"resume": "Radomir Saicic, porté par le mouvement étudiant, remporte la présidentielle.",
+"url": "https://www.rtbf.be/article/serbie-le-candidat-des-etudiants-radomir-saicic-elu-president-11835165",
+"visuel": {
+"decor": "ville",
+"objets": [
+"gens",
+"micro"
+]
+}
+},
+{
+"id": "poulpes-angleterre",
+"sujet": "sciences",
+"type": "article",
+"source": "Slate",
+"date": "2026-12-27",
+"titre": "Des millions de poulpes envahissent l'Angleterre",
+"resume": "Près de 50 fois plus de prises que durant les quatre années précédentes. Et ce n'est pas vraiment une bonne nouvelle.",
+"url": "https://www.slate.fr/sciences/millions-poulpes-envahissent-angleterre-mauvaise-nouvelle-mer-rechauffement-climatique-espece-predateur-faune-marine",
+"visuel": {
+"decor": "mer",
+"objets": [
+"poulpe"
+]
+}
+},
+{
+"id": "houilles-quemener",
+"sujet": "sport",
+"type": "article",
+"source": "Référence Trail",
+"date": "2026-12-27",
+"titre": "Partie derrière, elle double 1 000 coureurs et gagne",
+"resume": "À la Corrida de Houilles, Anaïs Quemener passe de la 1 261e à la 8e place du 10 km populaire, et première femme.",
+"url": "https://reference-trail.fr/corrida-de-houilles-anais-quemener-part-volontairement-derriere-double-plus-de-1-000-coureurs-et-gagne/",
+"visuel": {
+"decor": "ville",
+"objets": [
+"coureur",
+"medaille"
+]
+}
+},
+{
+"id": "taxis-bxl",
+"sujet": "technologie",
+"type": "article",
+"source": "RTBF",
+"date": "2026-12-27",
+"titre": "Bruxelles : les nouveaux taxis à zéro émission",
+"resume": "L'obligation entre en vigueur le 1er janvier.",
+"url": "https://www.rtbf.be/article/les-nouveaux-taxis-bruxellois-devront-etre-zero-emission-des-le-1er-janvier-11835024",
+"visuel": {
+"decor": "ville",
+"objets": [
+"voiture"
+]
+}
+},
+{
+"id": "louve-ursula",
+"sujet": "sciences",
+"type": "article",
+"source": "RTBF",
+"date": "2026-12-27",
+"titre": "La dernière louve du Limbourg s'appelle Ursula",
+"resume": "L'organisation Welkom Wolf vise ainsi la présidente de la Commission, qui a fait abaisser la protection du loup en Europe.",
+"url": "https://www.rtbf.be/article/la-derniere-louve-du-limbourg-baptisee-ursula-11835091",
+"visuel": {
+"decor": "foret",
+"objets": [
+"loup",
+"arbre"
+]
+}
+},
+{
+"id": "houilles-guillemot",
+"sujet": "sport",
+"type": "article",
+"source": "Stadion",
+"date": "2026-12-27",
+"titre": "Agathe Guillemot frôle le record de France du 5 km",
+"resume": "Victoire au sprint en 14'56 à la Corrida de Houilles, à trois secondes du record.",
+"url": "https://stadion-actu.fr/corrida-de-houilles-2026-agathe-guillemot-fait-petiller-le-chrono/",
+"visuel": {
+"decor": "piste",
+"objets": [
+"coureur",
+"chrono"
+]
+}
+},
+{
+"id": "supervolcans",
+"sujet": "sciences",
+"type": "article",
+"source": "Slate",
+"date": "2026-12-26",
+"titre": "Les supervolcans peuvent refroidir la Terre",
+"resume": "Selon une étude, plus de 80 % des avancées glaciaires de l'Holocène coïncident avec de grandes éruptions.",
+"url": "https://www.slate.fr/sciences/eruptions-volcaniques-supervolcans-refroidir-terre-glacier-dereglement-soleil-nuage-particules-climat",
+"visuel": {
+"decor": "montagne",
+"objets": [
+"volcan",
+"glacier"
+]
+}
+},
+{
+"id": "alpes-sud-ouvertes",
+"sujet": "sport",
+"type": "article",
+"source": "France 3 Régions",
+"date": "2026-12-23",
+"titre": "Où skier dans les Alpes du Sud pour le Nouvel An",
+"resume": "La carte des stations ouvertes. À Serre Chevalier, 35 cm en bas et jusqu'à 180 cm au sommet le 23 décembre.",
+"url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/hautes-alpes/gap/carte-neige-fraiche-dans-les-alpes-du-sud-voici-les-stations-ou-skier-pour-noel-et-le-jour-de-l-an-3470606.html",
+"visuel": {
+"decor": "montagne",
+"objets": [
+"skieur",
+"arbre"
+]
+}
+},
+{
+"id": "retro-culture-2026",
+"sujet": "culture",
+"type": "article",
+"source": "France Info",
+"date": "2026-12-20",
+"titre": "26 événements culturels qui ont marqué 2026",
+"resume": "De la tapisserie de Bayeux en voyage au prix Goncourt : la rétrospective de l'année.",
+"url": "https://www.franceinfo.fr/culture/l-il-dans-le-retro-26-evenements-culturels-qui-ont-marque-2026_8276321.html",
+"visuel": {
+"decor": "scene",
+"objets": [
+"livre",
+"guitare"
+]
+},
+"approx": false
+},
+{
+"id": "pdi5IJflugk",
+"sujet": "course",
+"type": "video",
+"source": "Coulisses des 25 h",
+"date": "2026-12-24",
+"titre": "25 heures à filmer le plus gros trail d'Internet",
+"resume": "Les coulisses du documentaire sur les 25 Heures Qui Courent, l'événement caritatif de Clem Qui Court.",
+"url": "https://www.youtube.com/watch?v=pdi5IJflugk",
+"approx": false,
+"visuel": {
+"decor": "sentier",
+"objets": [
+"camera",
+"coureur"
+]
+}
+},
+{
+"id": "kLVkQQEbT_U",
+"sujet": "planete",
+"type": "video",
+"source": "Sur le front",
+"date": "2026-12-18",
+"approx": true,
+"titre": "Qui bloque le retour de la consigne ?",
+"resume": "Verre, plastique : l'enquête en version intégrale.",
+"url": "https://www.youtube.com/watch?v=kLVkQQEbT_U",
+"visuel": {
+"decor": "industrie",
+"objets": [
+"camion",
+"goutte"
+]
+}
+},
+{
+"id": "ETQPnadkuJw",
+"sujet": "auto",
+"type": "video",
+"source": "Sylvain Lyve",
+"date": "2026-12-17",
+"titre": "Saint-Étienne, avec Mynthos",
+"resume": "Sylvain Lévy revient sur les lieux de son enfance : le musée de la Mine, puis Geoffroy-Guichard un soir de match.",
+"url": "https://www.youtube.com/watch?v=ETQPnadkuJw",
+"approx": false,
+"duree": "1 h 24",
+"visuel": {
+"decor": "industrie",
+"objets": [
+"voiturerouge"
+]
+}
+},
+{
+"id": "tMuw23WUWEk",
+"sujet": "auto",
+"type": "video",
+"source": "Sylvain Lyve",
+"date": "2026-12-10",
+"titre": "VTECH : les voitures volantes",
+"resume": "Et pourquoi, selon lui, ça n'existera jamais.",
+"url": "https://www.youtube.com/watch?v=tMuw23WUWEk",
+"approx": false,
+"visuel": {
+"decor": "ciel",
+"objets": [
+"voiturevolante"
+]
+}
+},
+{
+"id": "-_RQZMTHXJc",
+"sujet": "neige",
+"type": "video",
+"source": "Winteractivity",
+"date": "2026-12-09",
+"approx": false,
+"titre": "Le freeride est trop dangereux ?!",
+"resume": "L'épisode 225 : grosses chutes de neige en Savoie, et l'équipe file à l'ouverture de Val Thorens avec les copains.",
+"url": "https://www.youtube.com/watch?v=-_RQZMTHXJc",
+"visuel": {
+"decor": "montagne",
+"objets": [
+"skieur"
+]
+}
+},
+{
+"id": "IVrN203a8Jg",
+"sujet": "planete",
+"type": "video",
+"source": "Sur le front",
+"date": "2026-12-05",
+"approx": true,
+"titre": "Diamants : que cachent nos bagues ?",
+"resume": "L'enquête sur les bagues de fiançailles, en version intégrale.",
+"url": "https://www.youtube.com/watch?v=IVrN203a8Jg",
+"visuel": {
+"decor": "interieur",
+"objets": [
+"piece"
+]
+}
+},
+{
+"id": "u6A_vjBwbJg",
+"sujet": "planete",
+"type": "video",
+"source": "Sur le front",
+"date": "2026-12-02",
+"approx": true,
+"titre": "Bio : qui a vidé nos champs ?",
+"resume": "L'enquête en version intégrale.",
+"url": "https://www.youtube.com/watch?v=u6A_vjBwbJg",
+"visuel": {
+"decor": "champ",
+"objets": [
+"ble",
+"tracteur"
+]
+}
+},
+{
+"id": "UF_Q0TbHj-w",
+"sujet": "planete",
+"type": "video",
+"source": "Sur le front",
+"date": "2026-11-25",
+"titre": "Les laveurs de fumée empoisonnent la Méditerranée",
+"resume": "Un extrait de l'enquête d'Hugo Clément sur la folie des croisières.",
+"url": "https://www.youtube.com/watch?v=UF_Q0TbHj-w",
+"approx": true,
+"visuel": {
+"decor": "mer",
+"objets": [
+"paquebot",
+"fumee"
+]
+}
+},
+{
+"id": "ENywcfVWhok",
+"sujet": "neige",
+"type": "video",
+"source": "Winteractivity",
+"date": "2026-11-15",
+"approx": false,
+"titre": "Nos nouveaux skis sont…",
+"resume": "L'épisode 224 de la série.",
+"url": "https://www.youtube.com/watch?v=ENywcfVWhok",
+"visuel": {
+"decor": "montagne",
+"objets": [
+"skieur",
+"arbre"
+]
+}
+},
+{
+"id": "DRBJ5lzGCoQ",
+"sujet": "planete",
+"type": "video",
+"source": "Sur le front",
+"date": "2026-11-11",
+"titre": "Les îles privées des compagnies de croisière",
+"resume": "Un autre volet de l'enquête sur les croisières.",
+"url": "https://www.youtube.com/watch?v=DRBJ5lzGCoQ",
+"approx": true,
+"visuel": {
+"decor": "mer",
+"objets": [
+"paquebot",
+"arbre"
+]
+}
+},
+{
+"id": "v1iqnVH-K-U",
+"sujet": "neige",
+"type": "video",
+"source": "Winteractivity",
+"date": "2026-11-06",
+"titre": "L'impensable est arrivé sur cette compétition",
+"resume": "L'épisode 223 : l'équipe entre compétition et entraînement à la maison.",
+"url": "https://www.youtube.com/watch?v=v1iqnVH-K-U",
+"approx": true,
+"visuel": {
+"decor": "montagne",
+"objets": [
+"skieur",
+"medaille"
+]
+}
+},
+{
+"id": "Vdj03suixuQ",
+"sujet": "course",
+"type": "video",
+"source": "Clem Qui Court",
+"date": "2026-10-14",
+"titre": "Comment faire une bonne crêpe ?!",
+"resume": "Derrière le titre, les 175 km de l'Ultra Marin autour du golfe du Morbihan. Il termine 24e.",
+"url": "https://www.youtube.com/watch?v=Vdj03suixuQ",
+"approx": true,
+"visuel": {
+"decor": "interieur",
+"objets": [
+"crepe"
+]
+}
+},
+{
+"id": "hwr_yC90Z8c",
+"sujet": "auto",
+"type": "video",
+"source": "Sur le front",
+"date": "2026-10-09",
+"approx": true,
+"titre": "La voiture à hydrogène peut-elle nous sauver ?",
+"resume": "L'enquête en version intégrale.",
+"url": "https://www.youtube.com/watch?v=hwr_yC90Z8c",
+"visuel": {
+"decor": "route",
+"objets": [
+"voiture",
+"goutte"
+]
+}
+},
+{
+"id": "Xo8IrJ-W5V8",
+"sujet": "planete",
+"type": "video",
+"source": "Sur le front",
+"date": "2026-09-29",
+"titre": "Vêtements : le tour du monde en 4 jours",
+"resume": "L'enquête en version intégrale.",
+"url": "https://www.youtube.com/watch?v=Xo8IrJ-W5V8",
+"approx": true,
+"visuel": {
+"decor": "ciel",
+"objets": [
+"tshirt",
+"avion"
+]
+}
+},
+{
+"id": "zMR9OWLEv5w",
+"sujet": "planete",
+"type": "video",
+"source": "Sur le front",
+"date": "2026-09-25",
+"titre": "Des animaux menacés : tout pour les sauver",
+"resume": "L'enquête en version intégrale.",
+"url": "https://www.youtube.com/watch?v=zMR9OWLEv5w",
+"approx": true,
+"visuel": {
+"decor": "foret",
+"objets": [
+"loup",
+"tortue"
+]
+}
+},
+{
+"id": "T753L_rvNAE",
+"sujet": "planete",
+"type": "video",
+"source": "Sur le front",
+"date": "2026-09-18",
+"approx": true,
+"titre": "Qui se fait du blé avec nos aliments ?",
+"resume": "Produits en France, envoyés à l'étranger : l'enquête en version intégrale.",
+"url": "https://www.youtube.com/watch?v=T753L_rvNAE",
+"visuel": {
+"decor": "champ",
+"objets": [
+"ble",
+"camion"
+]
+}
+},
+{
+"id": "7hOSKeid4OI",
+"sujet": "course",
+"type": "video",
+"source": "Clem Qui Court",
+"date": "2026-08-23",
+"titre": "Baekdu Daegan, le film",
+"resume": "Clem s'attaque à un grand sentier de montagne. À garder pour une soirée tranquille, sur grand écran.",
+"url": "https://www.youtube.com/watch?v=7hOSKeid4OI",
+"approx": false,
+"visuel": {
+"decor": "montagne",
+"objets": [
+"coureur",
+"arbre"
+]
+}
+},
+{
+"id": "LU0rY0dUkpA",
+"sujet": "neige",
+"type": "video",
+"source": "Sur le front",
+"date": "2026-07-08",
+"titre": "Les poches d'eau sous le glacier de Tête Rousse",
+"resume": "Un extrait de l'émission consacrée aux glaciers.",
+"url": "https://www.youtube.com/watch?v=LU0rY0dUkpA",
+"approx": true,
+"visuel": {
+"decor": "montagne",
+"objets": [
+"glacier",
+"goutte"
+]
+}
+},
+{
+"id": "yFlo2MZE_D0",
+"sujet": "auto",
+"type": "video",
+"source": "Sylvain Lyve",
+"date": "2026-05-28",
+"titre": "Coller 6 voitures fait-il aller plus vite ?",
+"resume": "La question est idiote. La réponse est en vidéo.",
+"url": "https://www.youtube.com/watch?v=yFlo2MZE_D0",
+"approx": true,
+"visuel": {
+"decor": "route",
+"objets": [
+"voiture",
+"voiturerouge",
+"voiturerouge"
+]
+}
+},
+{
+"id": "fB3RDmpGtbQ",
+"sujet": "planete",
+"type": "video",
+"source": "Sur le front",
+"date": "2026-03-31",
+"titre": "Que se passe-t-il dans nos champs ?",
+"resume": "L'enquête en version intégrale.",
+"url": "https://www.youtube.com/watch?v=fB3RDmpGtbQ",
+"approx": true,
+"visuel": {
+"decor": "champ",
+"objets": [
+"tracteur",
+"ble"
+]
+}
+},
+{
+"id": "AMwr8FqCc-A",
+"sujet": "course",
+"type": "video",
+"source": "Clem Qui Court",
+"date": "2025-12-23",
+"titre": "Comment j'ai gagné l'UTMB.",
+"resume": "L'UTMB raconté à sa façon. Le titre n'est pas à prendre au premier degré.",
+"url": "https://www.youtube.com/watch?v=AMwr8FqCc-A",
+"approx": false,
+"visuel": {
+"decor": "sentier",
+"objets": [
+"coureur",
+"medaille"
+]
+}
+},
+{
+"id": "4kEtEQcb0ws",
+"sujet": "auto",
+"type": "video",
+"source": "Sylvain Lyve",
+"date": "2025-12-18",
+"approx": false,
+"titre": "24 heures pour fabriquer une voiture",
+"resume": "Un défi contre la montre : construire une voiture en une seule journée.",
+"url": "https://www.youtube.com/watch?v=4kEtEQcb0ws",
+"visuel": {
+"decor": "industrie",
+"objets": [
+"voiturerouge",
+"chrono"
+]
+}
+},
+{
+"id": "Ipo3Tq3p2-s",
+"sujet": "planete",
+"type": "video",
+"source": "Sur le front",
+"date": "2025-06-16",
+"approx": true,
+"titre": "Que fait-on de tout ce maïs ?",
+"resume": "L'enquête en version intégrale.",
+"url": "https://www.youtube.com/watch?v=Ipo3Tq3p2-s",
+"visuel": {
+"decor": "champ",
+"objets": [
+"tracteur"
+]
+}
+},
+{
+"id": "6rLudg3Rj5I",
+"sujet": "planete",
+"type": "video",
+"source": "Sur le front",
+"date": "2025-04-14",
+"approx": true,
+"titre": "Voiture, frigo, conserve : d'où vient l'acier ?",
+"resume": "Hugo Clément enquête sur l'acier « made in France » et sa dépendance au charbon. Version intégrale.",
+"url": "https://www.youtube.com/watch?v=6rLudg3Rj5I",
+"visuel": {
+"decor": "industrie",
+"objets": [
+"fumee",
+"voiture"
+]
+}
+},
+{
+"id": "P1x6Fi4TC3w",
+"sujet": "auto",
+"type": "video",
+"source": "Sylvain Lyve",
+"date": "2024-03-28",
+"approx": false,
+"titre": "Bugatti Veyron : une nouvelle ère",
+"resume": "L'essai de la Bugatti par Sylvain Lyve.",
+"url": "https://www.youtube.com/watch?v=P1x6Fi4TC3w",
+"visuel": {
+"decor": "route",
+"objets": [
+"voiturerouge"
+]
+}
+},
+{
+"id": "gIDYsPQ6_DI",
+"sujet": "neige",
+"type": "video",
+"source": "Winteractivity",
+"date": "2023-12-24",
+"approx": true,
+"titre": "Le clash des montagnes",
+"resume": "L'épisode 195 : Wadeck Gorak et Benoit L'Amour en visite, à la recherche de belles lignes dans la tempête.",
+"url": "https://www.youtube.com/watch?v=gIDYsPQ6_DI",
+"visuel": {
+"decor": "montagne",
+"objets": [
+"skieur",
+"glacier"
+]
+}
+},
+{
+"id": "x3rJ6-IbzFc",
+"sujet": "neige",
+"type": "video",
+"source": "Winteractivity",
+"date": "2022-12-25",
+"approx": true,
+"titre": "Mathys me fait la pow !",
+"resume": "L'épisode 176 : Micka, Mathys et Clementin dans la neige fraîche de décembre.",
+"url": "https://www.youtube.com/watch?v=x3rJ6-IbzFc",
+"visuel": {
+"decor": "montagne",
+"objets": [
+"skieur",
+"soleilnuage"
+]
+}
+}
+]
