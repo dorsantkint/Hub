@@ -17,40 +17,6 @@
 }
 },
 {
-"id": "bt-25-milliards",
-"sujet": "economie",
-"type": "article",
-"source": "The Brussels Times",
-"date": "2026-12-25",
-"titre": "Comment la Belgique pourrait trouver 25 milliards",
-"resume": "L'OCDE propose des économies et de nouvelles recettes pour réduire le déficit d'ici 2035. En anglais.",
-"url": "https://www.brusselstimes.com/belgium/2463700/staff-pensions-and-taxes-how-belgium-could-find-e25-billion",
-"visuel": {
-"decor": "ville",
-"objets": [
-"parlement",
-"piece"
-]
-}
-},
-{
-"id": "letemps-on",
-"sujet": "economie",
-"type": "article",
-"source": "Le Temps",
-"date": "2026-12-24",
-"titre": "Les chaussures On et leur croix suisse « made in Asia »",
-"resume": "Le succès de la marque zurichoise a relancé le débat sur l'usage du drapeau suisse, jusqu'au parlement.",
-"url": "https://www.letemps.ch/economie/entreprises/la-petite-croix-suisse-made-in-asia-qui-a-mis-les-chaussures-zurichoises-on-sur-la-table-du-parlement",
-"visuel": {
-"decor": "montagne",
-"objets": [
-"coureur",
-"drapeaux"
-]
-}
-},
-{
 "id": "vrt-faillites",
 "sujet": "economie",
 "type": "article",
@@ -131,23 +97,6 @@
 "objets": [
 "puce",
 "baisse"
-]
-}
-},
-{
-"id": "citadelle-seduit",
-"sujet": "sport",
-"type": "article",
-"source": "L'Avenir",
-"date": "2026-12-28",
-"titre": "Cyclo-cross : la Citadelle de Namur a encore séduit",
-"resume": "Le lendemain de la course, les échos venus de Namur, de Flandre et d'ailleurs sont enthousiastes.",
-"url": "https://www.lavenir.net/regions/namur/sports/2026/12/28/cyclo-cross-namur-la-citadelle-a-encore-seduit-5K67QMDPSBDVPCOOLJBFSSEZCU/",
-"visuel": {
-"decor": "foret",
-"objets": [
-"velo",
-"gens"
 ]
 }
 },
@@ -233,22 +182,6 @@
 "objets": [
 "tableau",
 "camera"
-]
-}
-},
-{
-"id": "wapo-democrats-cuba",
-"sujet": "geopolitique",
-"type": "article",
-"source": "Washington Post",
-"date": "2026-12-28",
-"titre": "Cuba : les démocrates veulent contrôler Trump",
-"resume": "Ils prennent la majorité au Congrès dans moins d'une semaine et contestent la légalité des frappes. En anglais.",
-"url": "https://www.washingtonpost.com/politics/2026/12/27/democrats-poised-control-congress-pledge-check-trump-cuba/",
-"visuel": {
-"decor": "ciel",
-"objets": [
-"parlement"
 ]
 }
 },
