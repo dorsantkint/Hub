@@ -18,6 +18,101 @@
   }
  },
  {
+  "id": "haaser-superg-bormio",
+  "sujet": "sport",
+  "type": "article",
+  "source": "Top Ski News",
+  "date": "2026-12-29",
+  "approx": false,
+  "titre": "Super-G de Bormio : Haaser devance les Suisses",
+  "resume": "L'Autrichien gagne avec 33 centièmes d'avance sur Rogentin. Odermatt partage la 3e place avec Hächler, et Giezendanner est le premier Français, 14e.",
+  "url": "https://topskinews.com/super-g-de-bormio-2026/",
+  "visuel": {
+   "decor": "montagne",
+   "objets": [
+    "skieur",
+    "chrono"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "foret-algues-bresil",
+  "sujet": "sciences",
+  "type": "article",
+  "source": "Futura",
+  "date": "2026-12-29",
+  "approx": false,
+  "titre": "Une forêt d'algues géante au large du Brésil",
+  "resume": "Les chercheurs ont cartographié au moins 14 500 km² d'algues. Cet écosystème stockerait environ 50 000 tonnes de carbone par an.",
+  "url": "https://www.futura-sciences.com/planete/actualites/bresil-chercheurs-cartographient-foret-algues-14-500-km2-cest-plus-grande-foret-marine-tropicale-monde-plus-vaste-ile-france-prf21-140225/",
+  "visuel": {
+   "decor": "mer",
+   "objets": [
+    "goutte",
+    "globe"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "salaires-reels-2027",
+  "sujet": "economie",
+  "type": "article",
+  "source": "Euronews",
+  "date": "2026-12-29",
+  "approx": false,
+  "titre": "Salaires réels en 2027 : qui y gagne en Europe ?",
+  "resume": "Dans l'UE, la hausse prévue n'est que de 0,6 % après inflation. La Lituanie est en tête, l'Italie et Malte reculeraient. En anglais.",
+  "url": "https://www.euronews.com/2026/12/29/real-wages-in-2027-where-in-europe-will-workers-be-better-or-worse-off",
+  "visuel": {
+   "decor": "ville",
+   "objets": [
+    "piece",
+    "gens"
+   ],
+   "moment": "aube"
+  }
+ },
+ {
+  "id": "ukraine-prisonniers",
+  "sujet": "geopolitique",
+  "type": "article",
+  "source": "France 24",
+  "date": "2026-12-29",
+  "approx": false,
+  "titre": "Kiev et Moscou vont échanger 700 prisonniers",
+  "resume": "L'Ukraine et la Russie annoncent toutes deux un échange de 700 prisonniers cette semaine.",
+  "url": "https://www.france24.com/fr/info-en-continu/20261229-kiev-et-moscou-annoncent-un-%C3%A9change-de-700-prisonniers-cette-semaine",
+  "visuel": {
+   "decor": "route",
+   "objets": [
+    "gens",
+    "drapeaux"
+   ],
+   "moment": "aube"
+  }
+ },
+ {
+  "id": "oulu-capitale-culture",
+  "sujet": "culture",
+  "type": "article",
+  "source": "Euronews",
+  "date": "2026-12-29",
+  "approx": false,
+  "titre": "Oulu prépare la suite de son année culturelle",
+  "resume": "La ville finlandaise, capitale européenne de la culture en 2026, veut garder son élan avec Lumo, un festival d'art et de technologie. En anglais.",
+  "url": "https://www.euronews.com/2026/12/29/northern-exposure-finlands-oulu-has-big-ambitions-beyond-its-year-as-european-capital-of-c",
+  "visuel": {
+   "decor": "scene",
+   "objets": [
+    "micro",
+    "gens"
+   ],
+   "moment": "nuit"
+  }
+ },
+ {
   "id": "havana-club",
   "sujet": "economie",
   "type": "article",
@@ -53,43 +148,6 @@
     "port"
    ],
    "moment": "soir"
-  }
- },
- {
-  "id": "conseil-simplification",
-  "sujet": "economie",
-  "type": "article",
-  "source": "France Info",
-  "date": "2026-12-29",
-  "approx": true,
-  "titre": "France : un conseil pour simplifier la vie des entreprises",
-  "resume": "Mis en place en janvier, il sera chargé d'évaluer l'impact des nouvelles normes sur les entreprises.",
-  "url": "https://www.franceinfo.fr/economie/entreprises/un-conseil-de-la-simplification-pour-les-entreprises-charge-d-evaluer-l-impact-des-nouvelles-normes-sera-mis-en-place-en-janvier_8348285.html",
-  "visuel": {
-   "decor": "ville",
-   "objets": [
-    "immeubles",
-    "livre"
-   ]
-  }
- },
- {
-  "id": "ukraine-prisonniers",
-  "sujet": "geopolitique",
-  "type": "article",
-  "source": "France 24",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Kiev et Moscou vont échanger 700 prisonniers",
-  "resume": "L'Ukraine et la Russie annoncent toutes deux un échange de 700 prisonniers cette semaine.",
-  "url": "https://www.france24.com/fr/info-en-continu/20261229-kiev-et-moscou-annoncent-un-%C3%A9change-de-700-prisonniers-cette-semaine",
-  "visuel": {
-   "decor": "route",
-   "objets": [
-    "gens",
-    "drapeaux"
-   ],
-   "moment": "aube"
   }
  },
  {
@@ -148,6 +206,25 @@
   }
  },
  {
+  "id": "nvidia-modele-geant",
+  "sujet": "technologie",
+  "type": "article",
+  "source": "Clubic",
+  "date": "2026-12-28",
+  "approx": false,
+  "titre": "NVIDIA préparerait une IA géante pour 2027",
+  "resume": "Le modèle compterait environ 2 000 milliards de paramètres. Une version allégée est prévue pour un usage local.",
+  "url": "https://www.clubic.com/actualite-645961-nvidia-preparerait-un-modele-d-ia-geant-avec-2-000-milliards-de-parametres-pour-2027.html",
+  "visuel": {
+   "decor": "industrie",
+   "objets": [
+    "puce",
+    "hausse"
+   ],
+   "moment": "nuit"
+  }
+ },
+ {
   "id": "vinyle-cd",
   "sujet": "culture",
   "type": "article",
@@ -164,6 +241,25 @@
     "hausse"
    ],
    "moment": "soir"
+  }
+ },
+ {
+  "id": "marches-2026",
+  "sujet": "economie",
+  "type": "article",
+  "source": "Euronews",
+  "date": "2026-12-28",
+  "approx": false,
+  "titre": "2026 en Bourse : le pétrole flambe, l'or décroche",
+  "resume": "Les cours du pétrole ont presque doublé et les géants de l'IA ont reculé. Le bilan d'une année mouvementée.",
+  "url": "https://fr.euronews.com/2026/12/28/les-marches-en-2026-le-petrole-flambe-lor-decroche-et-les-geants-de-lia-devissent",
+  "visuel": {
+   "decor": "mer",
+   "objets": [
+    "baril",
+    "hausse"
+   ],
+   "moment": "aube"
   }
  },
  {
@@ -186,6 +282,24 @@
   }
  },
  {
+  "id": "hollywood-ia",
+  "sujet": "culture",
+  "type": "article",
+  "source": "Boursorama",
+  "date": "2026-12-28",
+  "titre": "Hollywood s'ouvre peu à peu à l'IA",
+  "resume": "Après le rejet, les exemples se multiplient : un film recrée même l'acteur Val Kilmer par intelligence artificielle.",
+  "url": "https://boursorama.com/actualite-economique/actualites/apres-le-rejet-primaire-hollywood-s-ouvre-peu-a-peu-a-l-ia-6bf9aca5a5b38f5e7d430861c25492f3",
+  "visuel": {
+   "decor": "scene",
+   "objets": [
+    "cinema",
+    "robot"
+   ]
+  },
+  "approx": false
+ },
+ {
   "id": "changements-2027",
   "sujet": "economie",
   "type": "article",
@@ -204,19 +318,19 @@
   }
  },
  {
-  "id": "hollywood-ia",
-  "sujet": "culture",
+  "id": "victoires-2026",
+  "sujet": "sciences",
   "type": "article",
-  "source": "Boursorama",
+  "source": "Euronews",
   "date": "2026-12-28",
-  "titre": "Hollywood s'ouvre peu à peu à l'IA",
-  "resume": "Après le rejet, les exemples se multiplient : un film recrée même l'acteur Val Kilmer par intelligence artificielle.",
-  "url": "https://boursorama.com/actualite-economique/actualites/apres-le-rejet-primaire-hollywood-s-ouvre-peu-a-peu-a-l-ia-6bf9aca5a5b38f5e7d430861c25492f3",
+  "titre": "2026 a aussi eu ses bonnes nouvelles pour la nature",
+  "resume": "Un cadre juridique pour la haute mer, une déforestation au plus bas en Amazonie : le bilan des avancées de l'année.",
+  "url": "https://fr.euronews.com/2026/12/28/en-2026-les-energies-renouvelables-et-la-faune-signent-des-victoires-majeures",
   "visuel": {
-   "decor": "scene",
+   "decor": "mer",
    "objets": [
-    "cinema",
-    "robot"
+    "tortue",
+    "eoliennes"
    ]
   },
   "approx": false
@@ -239,23 +353,22 @@
   }
  },
  {
-  "id": "marches-2026",
-  "sujet": "economie",
+  "id": "ia-bilan-2026",
+  "sujet": "technologie",
   "type": "article",
-  "source": "Euronews",
+  "source": "Quartz",
   "date": "2026-12-28",
-  "approx": false,
-  "titre": "2026 en Bourse : le pétrole flambe, l'or décroche",
-  "resume": "Les cours du pétrole ont presque doublé et les géants de l'IA ont reculé. Le bilan d'une année mouvementée.",
-  "url": "https://fr.euronews.com/2026/12/28/les-marches-en-2026-le-petrole-flambe-lor-decroche-et-les-geants-de-lia-devissent",
+  "titre": "L'IA en 2026 : des maths résolues, des virus inventés",
+  "resume": "Le bilan d'une année, et les doutes sur sa capacité à casser le chiffrement qui protège tes comptes.",
+  "url": "https://fr.qz.com/ai-helped-solve-math-problems-invent-viruses-122826",
   "visuel": {
-   "decor": "mer",
+   "decor": "interieur",
    "objets": [
-    "baril",
-    "hausse"
-   ],
-   "moment": "aube"
-  }
+    "microscope",
+    "robot"
+   ]
+  },
+  "approx": false
  },
  {
   "id": "quadrantides",
@@ -314,22 +427,22 @@
   "approx": false
  },
  {
-  "id": "victoires-2026",
-  "sujet": "sciences",
+  "id": "vrt-mobilite-2027",
+  "sujet": "economie",
   "type": "article",
-  "source": "Euronews",
+  "source": "VRT NWS",
   "date": "2026-12-28",
-  "titre": "2026 a aussi eu ses bonnes nouvelles pour la nature",
-  "resume": "Un cadre juridique pour la haute mer, une déforestation au plus bas en Amazonie : le bilan des avancées de l'année.",
-  "url": "https://fr.euronews.com/2026/12/28/en-2026-les-energies-renouvelables-et-la-faune-signent-des-victoires-majeures",
+  "approx": false,
+  "titre": "Mobilité en 2027 : taxes auto et avion en Belgique",
+  "resume": "Avec la nouvelle taxe de circulation flamande, environ la moitié des automobilistes paieront plus, jusqu'à 100 euros par an. En néerlandais.",
+  "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/nieuw-mobiliteit-2027/",
   "visuel": {
-   "decor": "mer",
+   "decor": "route",
    "objets": [
-    "tortue",
-    "eoliennes"
+    "voiture",
+    "piece"
    ]
-  },
-  "approx": false
+  }
  },
  {
   "id": "iran-negociations",
@@ -350,42 +463,6 @@
   }
  },
  {
-  "id": "vrt-mobilite-2027",
-  "sujet": "economie",
-  "type": "article",
-  "source": "VRT NWS",
-  "date": "2026-12-28",
-  "approx": false,
-  "titre": "Mobilité en 2027 : taxes auto et avion en Belgique",
-  "resume": "Avec la nouvelle taxe de circulation flamande, environ la moitié des automobilistes paieront plus, jusqu'à 100 euros par an. En néerlandais.",
-  "url": "https://www.vrt.be/vrtnws/nl/2026/12/28/nieuw-mobiliteit-2027/",
-  "visuel": {
-   "decor": "route",
-   "objets": [
-    "voiture",
-    "piece"
-   ]
-  }
- },
- {
-  "id": "ia-bilan-2026",
-  "sujet": "technologie",
-  "type": "article",
-  "source": "Quartz",
-  "date": "2026-12-28",
-  "titre": "L'IA en 2026 : des maths résolues, des virus inventés",
-  "resume": "Le bilan d'une année, et les doutes sur sa capacité à casser le chiffrement qui protège tes comptes.",
-  "url": "https://fr.qz.com/ai-helped-solve-math-problems-invent-viruses-122826",
-  "visuel": {
-   "decor": "interieur",
-   "objets": [
-    "microscope",
-    "robot"
-   ]
-  },
-  "approx": false
- },
- {
   "id": "odermatt-bormio",
   "sujet": "sport",
   "type": "article",
@@ -404,61 +481,6 @@
   }
  },
  {
-  "id": "livres-economie",
-  "sujet": "culture",
-  "type": "article",
-  "source": "Boursorama",
-  "date": "2026-12-28",
-  "approx": false,
-  "titre": "Des livres d'économie pour finir l'année",
-  "resume": "Après beaucoup de chiffres, un peu de lettres : des idées de livres économiques à lire avant le Nouvel An.",
-  "url": "https://www.boursorama.com/bourse/actualites/apres-beaucoup-de-chiffres-un-peu-de-lettres-nos-idees-de-livres-economiques-pour-finir-l-annee-9b0ce100a6f07984b05defa6623a252a",
-  "visuel": {
-   "decor": "interieur",
-   "objets": [
-    "livre",
-    "piece"
-   ],
-   "moment": "soir"
-  }
- },
- {
-  "id": "van-aert-namur",
-  "sujet": "sport",
-  "type": "article",
-  "source": "RTBF",
-  "date": "2026-12-27",
-  "titre": "Une chute, puis le triomphe de Wout van Aert à Namur",
-  "resume": "C'est sa première victoire en cyclo-cross depuis janvier 2025, devant Del Grosso et Verstrynge.",
-  "url": "https://www.rtbf.be/article/une-chute-et-puis-un-triomphe-wout-van-aert-s-impose-sur-le-cyclocross-de-namur-11835104",
-  "visuel": {
-   "decor": "sentier",
-   "objets": [
-    "velo",
-    "medaille"
-   ]
-  },
-  "approx": false
- },
- {
-  "id": "mistral-cyber",
-  "sujet": "technologie",
-  "type": "article",
-  "source": "France Info",
-  "date": "2026-12-27",
-  "approx": false,
-  "titre": "Mistral AI confirme avoir subi une cyberattaque",
-  "resume": "L'intrusion date de novembre. Selon l'entreprise, elle ne concerne que certains espaces de travail créés les 3 et 4 novembre.",
-  "url": "https://franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html",
-  "visuel": {
-   "decor": "interieur",
-   "objets": [
-    "ordinateur",
-    "barriere"
-   ]
-  }
- },
- {
   "id": "serbie-president",
   "sujet": "geopolitique",
   "type": "article",
@@ -472,23 +494,6 @@
    "objets": [
     "gens",
     "micro"
-   ]
-  },
-  "approx": false
- },
- {
-  "id": "poulpes-angleterre",
-  "sujet": "sciences",
-  "type": "article",
-  "source": "Slate",
-  "date": "2026-12-27",
-  "titre": "Des millions de poulpes envahissent l'Angleterre",
-  "resume": "Près de 50 fois plus de prises que durant les quatre années précédentes. Et ce n'est pas vraiment une bonne nouvelle.",
-  "url": "https://www.slate.fr/sciences/millions-poulpes-envahissent-angleterre-mauvaise-nouvelle-mer-rechauffement-climatique-espece-predateur-faune-marine",
-  "visuel": {
-   "decor": "mer",
-   "objets": [
-    "poulpe"
    ]
   },
   "approx": false
@@ -512,41 +517,39 @@
   "approx": false
  },
  {
-  "id": "curiosity-record",
+  "id": "poulpes-angleterre",
   "sujet": "sciences",
   "type": "article",
-  "source": "Clubic",
-  "date": "2026-12-26",
-  "approx": false,
-  "titre": "Curiosity bat le record de longévité d'Opportunity",
-  "resume": "Avec 5 112 jours martiens, le robot dépasse Opportunity d'une journée. Il s'offre aussi son premier selfie en cinq ans.",
-  "url": "https://www.clubic.com/actualite-645820-curiosity-a-battu-d-un-jour-le-record-de-longevite-d-opportunity-sur-mars-apres-avoir-pris-son-premier-selfie-en-cinq-ans.html",
+  "source": "Slate",
+  "date": "2026-12-27",
+  "titre": "Des millions de poulpes envahissent l'Angleterre",
+  "resume": "Près de 50 fois plus de prises que durant les quatre années précédentes. Et ce n'est pas vraiment une bonne nouvelle.",
+  "url": "https://www.slate.fr/sciences/millions-poulpes-envahissent-angleterre-mauvaise-nouvelle-mer-rechauffement-climatique-espece-predateur-faune-marine",
   "visuel": {
-   "decor": "espace",
+   "decor": "mer",
    "objets": [
-    "robot",
-    "camera"
+    "poulpe"
    ]
-  }
+  },
+  "approx": false
  },
  {
-  "id": "box-office-2026",
-  "sujet": "culture",
+  "id": "van-aert-namur",
+  "sujet": "sport",
   "type": "article",
-  "source": "France 24",
-  "date": "2026-12-25",
-  "approx": false,
-  "titre": "Cinéma : 2026, meilleure année de la décennie",
-  "resume": "Le box-office signe sa meilleure année depuis le début de la décennie. En anglais.",
-  "url": "https://www.france24.com/en/live-news/20261225-cinema-revival-2026-was-box-office-s-best-year-of-the-decade",
+  "source": "RTBF",
+  "date": "2026-12-27",
+  "titre": "Une chute, puis le triomphe de Wout van Aert à Namur",
+  "resume": "C'est sa première victoire en cyclo-cross depuis janvier 2025, devant Del Grosso et Verstrynge.",
+  "url": "https://www.rtbf.be/article/une-chute-et-puis-un-triomphe-wout-van-aert-s-impose-sur-le-cyclocross-de-namur-11835104",
   "visuel": {
-   "decor": "scene",
+   "decor": "sentier",
    "objets": [
-    "cinema",
-    "hausse"
-   ],
-   "moment": "nuit"
-  }
+    "velo",
+    "medaille"
+   ]
+  },
+  "approx": false
  },
  {
   "id": "kLVkQQEbT_U",
