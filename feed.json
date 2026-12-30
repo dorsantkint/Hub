@@ -1,5 +1,159 @@
 [
  {
+  "id": "ia-congres-fevrier",
+  "sujet": "technologie",
+  "type": "article",
+  "source": "Clubic",
+  "date": "2026-12-30",
+  "approx": false,
+  "titre": "IA : cinq patrons attendus au Congrès américain",
+  "resume": "Musk, Altman, Zuckerberg, Pichai et Amodei doivent répondre le 9 février aux questions d'une commission de la Chambre sur la sécurité de l'IA.",
+  "url": "https://www.clubic.com/actualite-646168-patrons-ia-congres-americain-audition-9-fevrier-musk-altman-zuckerberg.html",
+  "visuel": {
+   "decor": "interieur",
+   "objets": [
+    "parlement",
+    "robot",
+    "micro"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "kiev-avant-treve",
+  "sujet": "geopolitique",
+  "type": "article",
+  "source": "France 24",
+  "date": "2026-12-30",
+  "approx": false,
+  "titre": "Kiev attaquée juste avant la trêve du Nouvel An",
+  "resume": "La capitale ukrainienne a été visée quelques heures avant l'entrée en vigueur de la trêve du Nouvel An.",
+  "url": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions",
+  "visuel": {
+   "decor": "ville",
+   "objets": [
+    "journal",
+    "drapeaux"
+   ],
+   "moment": "nuit"
+  }
+ },
+ {
+  "id": "cac40-bilan-2026",
+  "sujet": "economie",
+  "type": "article",
+  "source": "Boursorama",
+  "date": "2026-12-30",
+  "approx": false,
+  "titre": "CAC 40 : les gagnants et les perdants de 2026",
+  "resume": "STMicroelectronics finit en tête avec environ +88 %, tandis que Stellantis perd près de 69 % et que le luxe recule nettement. Tu y trouves le bilan de l'année, valeur par valeur.",
+  "url": "https://www.boursorama.com/bourse/actualites/les-gagnants-et-les-perdants-du-cac-40-en-2026-333f3dd540380d2ebeb96bf6541b4629",
+  "visuel": {
+   "decor": "ville",
+   "objets": [
+    "baisse",
+    "puce",
+    "immeubles"
+   ],
+   "moment": "soir"
+  }
+ },
+ {
+  "id": "cuba-discussions-trump",
+  "sujet": "geopolitique",
+  "type": "article",
+  "source": "Euronews",
+  "date": "2026-12-30",
+  "approx": false,
+  "titre": "Cuba : Trump vante de « très bonnes » discussions",
+  "resume": "Après les frappes américaines, Donald Trump parle d'échanges positifs avec l'île et suggère que l'Iran a pu fournir une partie des armes. L'ONU appelle à la retenue. En anglais.",
+  "url": "https://www.euronews.com/2026/12/30/trump-hails-extremely-good-cuba-talks-suggests-iran-could-have-supplied-some-weaponry",
+  "visuel": {
+   "decor": "mer",
+   "objets": [
+    "drapeaux",
+    "journal"
+   ],
+   "moment": "aube"
+  }
+ },
+ {
+  "id": "ayaneo-pocket-play",
+  "sujet": "technologie",
+  "type": "article",
+  "source": "Clubic",
+  "date": "2026-12-30",
+  "approx": false,
+  "titre": "AYANEO ressuscite l'idée du Xperia Play",
+  "resume": "Un téléphone dont l'écran coulisse pour révéler des commandes de jeu : la campagne Kickstarter du Pocket Play est prévue pour janvier 2027. Le prix n'est pas encore connu.",
+  "url": "https://clubic.com/actualite-646054-le-xperia-play-avait-15-ans-d-avance-ayaneo-va-ressusciter-son-concept-des-janvier-2027.html",
+  "visuel": {
+   "decor": "interieur",
+   "objets": [
+    "telephone",
+    "puce"
+   ],
+   "moment": "nuit"
+  }
+ },
+ {
+  "id": "bourses-europe-2026",
+  "sujet": "economie",
+  "type": "article",
+  "source": "Euronews",
+  "date": "2026-12-30",
+  "approx": false,
+  "titre": "La Bourse bulgare a fait mieux que Wall Street",
+  "resume": "L'indice de Sofia gagne 95,5 % en 2026, contre 8 % pour le S&P 500. Sur 24 indices européens comparés, 21 battent l'indice américain. En anglais.",
+  "url": "https://www.euronews.com/2026/12/30/bulgarias-stock-market-beat-wall-street-how-did-the-rest-of-europe-fare-in-2026",
+  "visuel": {
+   "decor": "ville",
+   "objets": [
+    "hausse",
+    "globe"
+   ],
+   "moment": "aube"
+  }
+ },
+ {
+  "id": "cinema-entrees-2026",
+  "sujet": "culture",
+  "type": "article",
+  "source": "France Info",
+  "date": "2026-12-30",
+  "approx": true,
+  "titre": "Cinéma : près de 190 millions d'entrées en France",
+  "resume": "Les salles françaises signent en 2026 leur meilleure année depuis 2019.",
+  "url": "https://www.franceinfo.fr/culture/cinema/cinema-pres-de-190-millions-d-entrees-vendues-en-2026-en-france-meilleure-annee-depuis-2019_8349533.html",
+  "visuel": {
+   "decor": "scene",
+   "objets": [
+    "cinema",
+    "gens"
+   ],
+   "moment": "nuit"
+  }
+ },
+ {
+  "id": "robots-allemagne",
+  "sujet": "technologie",
+  "type": "article",
+  "source": "Euronews",
+  "date": "2026-12-30",
+  "approx": false,
+  "titre": "Robots humanoïdes : la carte à jouer de l'Allemagne",
+  "resume": "La Chine domine les livraisons, mais une étude voit une chance pour les fournisseurs allemands : articulations, mains et capteurs. Un humanoïde compte plus de 40 articulations.",
+  "url": "https://fr.euronews.com/2026/12/30/les-articulations-et-les-mains-des-robots-humanoides-sont-une-chance-pour-lallemagne",
+  "visuel": {
+   "decor": "industrie",
+   "objets": [
+    "robot",
+    "puce"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
   "id": "inflation-ue-2027",
   "sujet": "economie",
   "type": "article",
@@ -38,42 +192,98 @@
   }
  },
  {
-  "id": "ayaneo-pocket-play",
-  "sujet": "technologie",
-  "type": "article",
-  "source": "Clubic",
-  "date": "2026-12-30",
-  "approx": false,
-  "titre": "AYANEO ressuscite l'idée du Xperia Play",
-  "resume": "Un téléphone dont l'écran coulisse pour révéler des commandes de jeu : la campagne Kickstarter du Pocket Play est prévue pour janvier 2027. Le prix n'est pas encore connu.",
-  "url": "https://clubic.com/actualite-646054-le-xperia-play-avait-15-ans-d-avance-ayaneo-va-ressusciter-son-concept-des-janvier-2027.html",
-  "visuel": {
-   "decor": "interieur",
-   "objets": [
-    "telephone",
-    "puce"
-   ],
-   "moment": "nuit"
-  }
- },
- {
-  "id": "lille-ville-rapide",
+  "id": "new-balance-prototype",
   "sujet": "sport",
   "type": "article",
   "source": "u-Trail",
   "date": "2026-12-29",
   "approx": false,
-  "titre": "Lille, deuxième ville la plus rapide du monde",
-  "resume": "Hors marathon, Lille est deuxième au classement mondial des courses sur route les plus rapides. Tu y retrouves les 12 min 51 s de Jimmy Gressier sur 5 km, record d'Europe.",
-  "url": "https://www2.u-trail.com/course-a-pied-cette-ville-francaise-est-la-deuxieme-plus-rapide-du-monde/",
+  "titre": "New Balance : un prototype autorisé fait débat",
+  "resume": "World Athletics valide une chaussure à la semelle évidée sous le milieu du pied. L'accord est provisoire et exclut certaines grandes compétitions.",
+  "url": "https://www2.u-trail.com/chaussures-de-running-world-athletics-a-autorise-un-nouveau-prototype-new-balance-qui-fait-polemique/",
   "visuel": {
-   "decor": "ville",
+   "decor": "piste",
    "objets": [
     "coureur",
-    "chrono",
-    "immeubles"
+    "chrono"
    ],
    "moment": "jour"
+  }
+ },
+ {
+  "id": "glioblastome-trajectoires",
+  "sujet": "sciences",
+  "type": "article",
+  "source": "Futura",
+  "date": "2026-12-29",
+  "approx": false,
+  "titre": "Cancer du cerveau : une évolution moins chaotique",
+  "resume": "Des chercheurs ont analysé environ un million de cellules de glioblastome et montrent que leurs états suivent des trajectoires prévisibles.",
+  "url": "https://futura-sciences.com/sante/actualites/cancer-cerveau-on-croyait-chaotique-ce-cancer-cerveau-suit-fait-trajectoires-previsibles-montrent-chercheurs-k8p9-140493",
+  "visuel": {
+   "decor": "interieur",
+   "objets": [
+    "microscope",
+    "ordinateur"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "tranchand-merrell",
+  "sujet": "sport",
+  "type": "article",
+  "source": "u-Trail",
+  "date": "2026-12-29",
+  "approx": false,
+  "titre": "Trail : Frédéric Tranchand quitte Merrell",
+  "resume": "Le champion du monde 2025 de trail court s'en va après deux saisons, marquées aussi par un titre européen et une victoire sur l'OCC. Son prochain sponsor n'est pas connu.",
+  "url": "https://www2.u-trail.com/le-champion-du-monde-de-trail-court-frederic-tranchand-quitte-merrell-apres-deux-saisons-exceptionnelles/",
+  "visuel": {
+   "decor": "sentier",
+   "objets": [
+    "coureur",
+    "medaille"
+   ],
+   "moment": "aube"
+  }
+ },
+ {
+  "id": "albums-france-2026",
+  "sujet": "culture",
+  "type": "article",
+  "source": "France Info",
+  "date": "2026-12-29",
+  "approx": true,
+  "titre": "Musique : huit albums français dans le top 10",
+  "resume": "En 2026, huit des dix albums les plus écoutés en France sont français. Disiz et Theodora, Nono La Grinta et PLK figurent parmi les titres phares.",
+  "url": "https://www.franceinfo.fr/culture/musique/la-production-musicale-francaise-confirme-son-ancrage-en-2026-avec-huit-albums-tricolores-parmi-les-dix-les-plus-ecoutes_8349071.html",
+  "visuel": {
+   "decor": "scene",
+   "objets": [
+    "micro",
+    "guitare"
+   ],
+   "moment": "soir"
+  }
+ },
+ {
+  "id": "bandelettes-nasales",
+  "sujet": "sport",
+  "type": "article",
+  "source": "u-Trail",
+  "date": "2026-12-29",
+  "approx": false,
+  "titre": "Courir avec une bandelette nasale, ça sert ?",
+  "resume": "Les études ne montrent pas de gain net de performance. Tu peux y gagner en confort, surtout si tu as le nez bouché.",
+  "url": "https://www2.u-trail.com/bandelettes-nasales-pour-courir-efficacite/",
+  "visuel": {
+   "decor": "route",
+   "objets": [
+    "coureur",
+    "arbre"
+   ],
+   "moment": "soir"
   }
  },
  {
@@ -114,25 +324,6 @@
   }
  },
  {
-  "id": "bresil-viande-ue",
-  "sujet": "economie",
-  "type": "article",
-  "source": "RTBF",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Viande : le Brésil envisage de répliquer à l'UE",
-  "resume": "Privé d'exportation de viande vers l'Union européenne, le Brésil envisage des mesures de réciprocité.",
-  "url": "https://www.rtbf.be/article/interdit-d-exporter-sa-viande-vers-l-ue-le-bresil-envisage-des-mesures-de-reciprocite-11835768",
-  "visuel": {
-   "decor": "mer",
-   "objets": [
-    "port",
-    "drapeaux"
-   ],
-   "moment": "jour"
-  }
- },
- {
   "id": "cuba-reactions-monde",
   "sujet": "geopolitique",
   "type": "article",
@@ -170,20 +361,20 @@
   }
  },
  {
-  "id": "del-grosso-besancon",
+  "id": "haaser-superg-bormio",
   "sujet": "sport",
   "type": "article",
-  "source": "RTBF",
+  "source": "Top Ski News",
   "date": "2026-12-29",
   "approx": false,
-  "titre": "Cyclo-cross : Del Grosso gagne à Besançon",
-  "resume": "Le Néerlandais Tibor Del Grosso fait coup double : il remporte la manche de Coupe du monde et prend la tête du classement.",
-  "url": "https://www.rtbf.be/article/coup-double-pour-le-neerlandais-tibor-del-grosso-vainqueur-a-besancon-et-nouveau-leader-11835704",
+  "titre": "Super-G de Bormio : Haaser devance les Suisses",
+  "resume": "L'Autrichien gagne avec 33 centièmes d'avance sur Rogentin. Odermatt partage la 3e place avec Hächler, et Giezendanner est le premier Français, 14e.",
+  "url": "https://topskinews.com/super-g-de-bormio-2026/",
   "visuel": {
-   "decor": "sentier",
+   "decor": "montagne",
    "objets": [
-    "velo",
-    "medaille"
+    "skieur",
+    "chrono"
    ],
    "moment": "jour"
   }
@@ -203,6 +394,25 @@
    "objets": [
     "goutte",
     "globe"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "del-grosso-besancon",
+  "sujet": "sport",
+  "type": "article",
+  "source": "RTBF",
+  "date": "2026-12-29",
+  "approx": false,
+  "titre": "Cyclo-cross : Del Grosso gagne à Besançon",
+  "resume": "Le Néerlandais Tibor Del Grosso fait coup double : il remporte la manche de Coupe du monde et prend la tête du classement.",
+  "url": "https://www.rtbf.be/article/coup-double-pour-le-neerlandais-tibor-del-grosso-vainqueur-a-besancon-et-nouveau-leader-11835704",
+  "visuel": {
+   "decor": "sentier",
+   "objets": [
+    "velo",
+    "medaille"
    ],
    "moment": "jour"
   }
@@ -284,155 +494,6 @@
   }
  },
  {
-  "id": "haaser-superg-bormio",
-  "sujet": "sport",
-  "type": "article",
-  "source": "Top Ski News",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Super-G de Bormio : Haaser devance les Suisses",
-  "resume": "L'Autrichien gagne avec 33 centièmes d'avance sur Rogentin. Odermatt partage la 3e place avec Hächler, et Giezendanner est le premier Français, 14e.",
-  "url": "https://topskinews.com/super-g-de-bormio-2026/",
-  "visuel": {
-   "decor": "montagne",
-   "objets": [
-    "skieur",
-    "chrono"
-   ],
-   "moment": "jour"
-  }
- },
- {
-  "id": "salaires-reels-2027",
-  "sujet": "economie",
-  "type": "article",
-  "source": "Euronews",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Salaires réels en 2027 : qui y gagne en Europe ?",
-  "resume": "Dans l'UE, la hausse prévue n'est que de 0,6 % après inflation. La Lituanie est en tête, l'Italie et Malte reculeraient. En anglais.",
-  "url": "https://www.euronews.com/2026/12/29/real-wages-in-2027-where-in-europe-will-workers-be-better-or-worse-off",
-  "visuel": {
-   "decor": "ville",
-   "objets": [
-    "piece",
-    "gens"
-   ],
-   "moment": "aube"
-  }
- },
- {
-  "id": "climat-catastrophes",
-  "sujet": "sciences",
-  "type": "article",
-  "source": "France Info",
-  "date": "2026-12-29",
-  "approx": true,
-  "titre": "Climat : l'humain derrière la majorité des catastrophes",
-  "resume": "La plupart des catastrophes naturelles survenues en 2026 ont été causées par le réchauffement climatique d'origine humaine.",
-  "url": "https://www.franceinfo.fr/environnement/crise-climatique/la-majorite-des-catastrophes-naturelles-survenues-en-2026-ont-ete-causees-par-le-rechauffement-climatique-d-origine-humaine_8348276.html",
-  "visuel": {
-   "decor": "ville",
-   "objets": [
-    "pluie",
-    "globe"
-   ]
-  }
- },
- {
-  "id": "byd-camions",
-  "sujet": "technologie",
-  "type": "article",
-  "source": "Clubic",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "BYD veut recharger ses camions en quelques minutes",
-  "resume": "Son petit camion de livraison T5 passerait de 10 à 70 % de batterie en 8 minutes environ. L'autonomie n'est pas encore connue.",
-  "url": "https://www.clubic.com/actualite-645967-apres-les-voitures-byd-veut-revolutionner-les-camions-electriques-avec-une-recharge-eclair.html",
-  "visuel": {
-   "decor": "route",
-   "objets": [
-    "camion",
-    "chrono"
-   ]
-  }
- },
- {
-  "id": "cuba-anaconda",
-  "sujet": "geopolitique",
-  "type": "article",
-  "source": "Euronews",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Cuba : la « stratégie de l'anaconda » de Trump",
-  "resume": "Selon un chercheur de l'institut Elcano, Washington resserre la pression pour pousser une partie du pouvoir à négocier, sans guerre au sol.",
-  "url": "https://fr.euronews.com/2026/12/29/cuba-la-strategie-de-lanaconda-ou-comment-trump-veut-etrangler-le-regime-sans-debarquer",
-  "visuel": {
-   "decor": "mer",
-   "objets": [
-    "drapeaux",
-    "port"
-   ],
-   "moment": "soir"
-  }
- },
- {
-  "id": "allure-courir",
-  "sujet": "sport",
-  "type": "article",
-  "source": "u-Trail",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "À quelle allure courir pour progresser ?",
-  "resume": "Le point sur les études de 2026 : la règle des 80/20 reste un bon repère, sans être obligatoire. Fie-toi à une allure où tu peux parler.",
-  "url": "https://www2.u-trail.com/a-quelle-allure-faut-il-vraiment-courir-pour-progresser-ce-que-les-etudes-de-2026-nous-ont-appris/",
-  "visuel": {
-   "decor": "sentier",
-   "objets": [
-    "coureur",
-    "chrono"
-   ],
-   "moment": "aube"
-  }
- },
- {
-  "id": "haumea-noyau",
-  "sujet": "sciences",
-  "type": "article",
-  "source": "Futura",
-  "date": "2026-12-28",
-  "approx": false,
-  "titre": "Haumea : ce que cache la planète naine en forme d'œuf",
-  "resume": "Vingt ans d'observations de Hubble suggèrent un noyau rocheux dense sous environ 160 km de glace. Un océan a peut-être existé sous cette glace par le passé.",
-  "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-apres-20-ans-observations-hubble-astronomes-decouvrent-ce-cache-cette-etrange-planete-naine-forme-oeuf-confins-systeme-solaire-140553/",
-  "visuel": {
-   "decor": "espace",
-   "objets": [
-    "telescope"
-   ],
-   "moment": "nuit"
-  }
- },
- {
-  "id": "marches-2026",
-  "sujet": "economie",
-  "type": "article",
-  "source": "Euronews",
-  "date": "2026-12-28",
-  "approx": false,
-  "titre": "2026 en Bourse : le pétrole flambe, l'or décroche",
-  "resume": "Les cours du pétrole ont presque doublé et les géants de l'IA ont reculé. Le bilan d'une année mouvementée.",
-  "url": "https://fr.euronews.com/2026/12/28/les-marches-en-2026-le-petrole-flambe-lor-decroche-et-les-geants-de-lia-devissent",
-  "visuel": {
-   "decor": "mer",
-   "objets": [
-    "baril",
-    "hausse"
-   ],
-   "moment": "aube"
-  }
- },
- {
   "id": "vinyle-cd",
   "sujet": "culture",
   "type": "article",
@@ -449,43 +510,6 @@
     "hausse"
    ],
    "moment": "soir"
-  }
- },
- {
-  "id": "nvidia-modele-geant",
-  "sujet": "technologie",
-  "type": "article",
-  "source": "Clubic",
-  "date": "2026-12-28",
-  "approx": false,
-  "titre": "NVIDIA préparerait une IA géante pour 2027",
-  "resume": "Le modèle compterait environ 2 000 milliards de paramètres. Une version allégée est prévue pour un usage local.",
-  "url": "https://www.clubic.com/actualite-645961-nvidia-preparerait-un-modele-d-ia-geant-avec-2-000-milliards-de-parametres-pour-2027.html",
-  "visuel": {
-   "decor": "industrie",
-   "objets": [
-    "puce",
-    "hausse"
-   ],
-   "moment": "nuit"
-  }
- },
- {
-  "id": "odermatt-bormio",
-  "sujet": "sport",
-  "type": "article",
-  "source": "France 24",
-  "date": "2026-12-28",
-  "approx": false,
-  "titre": "Ski : Odermatt gagne enfin la descente de Bormio",
-  "resume": "C'est sa première victoire en descente sur cette piste. Il se rapproche de Pinheiro au classement général. En anglais.",
-  "url": "https://www.france24.com/en/live-news/20261228-odermatt-takes-his-first-bormio-downhill-victory",
-  "visuel": {
-   "decor": "montagne",
-   "objets": [
-    "skieur",
-    "medaille"
-   ]
   }
  },
  {
@@ -526,41 +550,23 @@
   }
  },
  {
-  "id": "frank-ocean",
-  "sujet": "culture",
+  "id": "dents-demence",
+  "sujet": "sciences",
   "type": "article",
-  "source": "France Info",
-  "date": "2026-12-28",
+  "source": "Futura",
+  "date": "2026-12-26",
   "approx": false,
-  "titre": "Frank Ocean dévoile un premier titre après six ans",
-  "resume": "Un morceau d'environ six minutes, chanté au volant et publié sur Instagram. Son dernier album date de 2016.",
-  "url": "https://www.franceinfo.fr/culture/musique/le-musicien-et-chanteur-americain-frank-ocean-devoile-son-premier-titre-sur-la-toile-apres-six-ans-d-absence_8347286.html",
-  "visuel": {
-   "decor": "route",
-   "objets": [
-    "voiture",
-    "micro"
-   ],
-   "moment": "soir"
-  }
- },
- {
-  "id": "fwb-cyber",
-  "sujet": "technologie",
-  "type": "article",
-  "source": "RTBF",
-  "date": "2026-12-28",
-  "titre": "Cyberincident majeur à la Fédération Wallonie-Bruxelles",
-  "resume": "Détecté dimanche, il rend plusieurs services en ligne indisponibles ou difficiles d'accès. Les équipes informatiques de l'ETNIC sont mobilisées.",
-  "url": "https://www.rtbf.be/article/la-federation-wallonie-bruxelles-touchee-par-un-incident-majeur-de-cybersecurite-11835172",
+  "titre": "Dents perdues et démence : un lien observé",
+  "resume": "Une étude japonaise a suivi 47 293 seniors pendant neuf ans : le risque est 27 % plus élevé chez ceux qui n'ont plus de dents. C'est une association, pas une preuve de cause.",
+  "url": "https://www.futura-sciences.com/sante/actualites/dents-demence-ce-nombre-dents-quil-vous-reste-revele-selon-etude-menee-47-293-seniors-pendant-9-ans-k8p9-140448/",
   "visuel": {
    "decor": "interieur",
    "objets": [
-    "ordinateur",
-    "cadenas"
-   ]
-  },
-  "approx": false
+    "livre",
+    "gens"
+   ],
+   "moment": "jour"
+  }
  },
  {
   "id": "kLVkQQEbT_U",
