@@ -1,5 +1,159 @@
 [
  {
+  "id": "firefox-dma",
+  "sujet": "technologie",
+  "type": "article",
+  "source": "Clubic",
+  "date": "2026-12-31",
+  "approx": false,
+  "titre": "Firefox gagne 8 millions d'utilisateurs grâce au DMA",
+  "resume": "C'est le chiffre avancé par le patron de Mozilla. L'entreprise dépend toujours des moteurs de recherche, qui lui ont versé 545 millions de dollars en 2025.",
+  "url": "https://www.clubic.com/actualite-646330-firefox-8-millions-utilisateurs-dma-mozilla-argent-google.html",
+  "visuel": {
+   "decor": "interieur",
+   "objets": [
+    "ordinateur",
+    "hausse",
+    "globe"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "treve-nouvel-an",
+  "sujet": "geopolitique",
+  "type": "article",
+  "source": "Euronews",
+  "date": "2026-12-31",
+  "approx": false,
+  "titre": "Ukraine-Russie : la trêve du Nouvel An a commencé",
+  "resume": "Négociée par Washington, elle doit durer 48 heures, jusqu'au 1er janvier au soir. 350 prisonniers de guerre ont été échangés mercredi.",
+  "url": "https://fr.euronews.com/2026/12/31/russie-ukraine-une-treve-negociee-par-washington-entre-en-vigueur-pour-le-nouvel-an",
+  "visuel": {
+   "decor": "champ",
+   "objets": [
+    "drapeaux",
+    "journal"
+   ],
+   "moment": "aube"
+  }
+ },
+ {
+  "id": "marches-bilan-2026",
+  "sujet": "economie",
+  "type": "article",
+  "source": "Boursorama",
+  "date": "2026-12-31",
+  "approx": false,
+  "titre": "Pétrole, or, euro : le bilan des marchés en 2026",
+  "resume": "Le pétrole a pris environ 50 % sur fond de guerre en Iran, l'or a perdu près de 36 % et l'euro 9,5 %. Tu y trouves le tour de l'année, marché par marché.",
+  "url": "https://www.boursorama.com/bourse/actualites/les-marches-en-2026-bombes-obligations-et-robots-f48df31016f82c0f2ca8bbb3c8462e5f",
+  "visuel": {
+   "decor": "industrie",
+   "objets": [
+    "baril",
+    "hausse",
+    "piece"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "anthropic-google-attaques",
+  "sujet": "technologie",
+  "type": "article",
+  "source": "Euronews",
+  "date": "2026-12-31",
+  "approx": false,
+  "titre": "IA : Anthropic dit avoir évité une cyberattaque",
+  "resume": "L'annonce suit le vol du code de deux modèles en test chez Google. On ne sait pas encore si les deux affaires sont liées.",
+  "url": "https://fr.euronews.com/2026/12/31/anthropic-dit-avoir-dejoue-une-cyberattaque-alors-que-google-revele-un-vol-de-code-dia",
+  "visuel": {
+   "decor": "ville",
+   "objets": [
+    "cadenas",
+    "ordinateur"
+   ],
+   "moment": "nuit"
+  }
+ },
+ {
+  "id": "pepins-champagne",
+  "sujet": "sciences",
+  "type": "article",
+  "source": "Futura",
+  "date": "2026-12-31",
+  "approx": false,
+  "titre": "Des pépins de raisin racontent l'avant-champagne",
+  "resume": "L'étude de 572 pépins trouvés à Reims et Troyes montre l'arrivée de vignes adaptées au froid, un peu plus de deux siècles avant l'invention du champagne.",
+  "url": "https://www.futura-sciences.com/sciences/actualites/histoire-deux-siecles-avant-invention-champagne-quelque-chose-change-vignoble-chercheurs-retrouvent-trace-pepins-raisin-140606/",
+  "visuel": {
+   "decor": "champ",
+   "objets": [
+    "microscope",
+    "arbre"
+   ],
+   "moment": "soir"
+  }
+ },
+ {
+  "id": "pop-culture-2026",
+  "sujet": "culture",
+  "type": "article",
+  "source": "RTBF",
+  "date": "2026-12-31",
+  "approx": true,
+  "titre": "Pop culture : les moments forts de 2026",
+  "resume": "De la mort de Clint Eastwood aux huit prix de GTA VI aux Game Awards, la RTBF te résume l'année en musique, cinéma et jeux vidéo.",
+  "url": "https://www.rtbf.be/article/musique-cinema-people-retour-sur-les-moments-forts-de-la-pop-culture-qui-ont-marque-2026-11833906",
+  "visuel": {
+   "decor": "scene",
+   "objets": [
+    "cinema",
+    "micro"
+   ],
+   "moment": "soir"
+  }
+ },
+ {
+  "id": "trump-iran-frappes",
+  "sujet": "geopolitique",
+  "type": "article",
+  "source": "Euronews",
+  "date": "2026-12-31",
+  "approx": false,
+  "titre": "Iran : Trump envisagerait de nouvelles frappes",
+  "resume": "Selon des médias américains, il a réuni son équipe de sécurité nationale mercredi. Un responsable cité par Axios assure qu'aucune décision n'est prise.",
+  "url": "https://fr.euronews.com/2026/12/31/trump-envisagerait-de-nouvelles-frappes-militaires-contre-liran-selon-les-medias-americain",
+  "visuel": {
+   "decor": "interieur",
+   "objets": [
+    "journal",
+    "drapeaux"
+   ],
+   "moment": "nuit"
+  }
+ },
+ {
+  "id": "hiresweet-linkedin",
+  "sujet": "technologie",
+  "type": "article",
+  "source": "Clubic",
+  "date": "2026-12-31",
+  "approx": false,
+  "titre": "Recrutement par IA : HireSweet gagne en appel",
+  "resume": "Son concurrent Talent Club l'accusait d'aspirer les données de LinkedIn. La cour d'appel de Paris rejette la demande, faute de preuve technique.",
+  "url": "https://www.clubic.com/actualite-646309-une-entreprise-qui-promettait-d-automatiser-la-chasse-aux-candidats-avec-l-ia-accusee-de-siphonner-linkedin-et-trainee-en-justice.html",
+  "visuel": {
+   "decor": "interieur",
+   "objets": [
+    "robot",
+    "gens"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
   "id": "marches-themes-2027",
   "sujet": "economie",
   "type": "article",
@@ -34,63 +188,6 @@
    "objets": [
     "velo",
     "gens"
-   ],
-   "moment": "nuit"
-  }
- },
- {
-  "id": "frappes-avant-treve",
-  "sujet": "geopolitique",
-  "type": "article",
-  "source": "France Info",
-  "date": "2026-12-30",
-  "approx": true,
-  "titre": "Ukraine : frappes mortelles à l'approche de la trêve",
-  "resume": "De nouvelles frappes ont fait des morts en Ukraine à quelques heures de la trêve du Nouvel An.",
-  "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-de-nouvelles-frappes-mortelles-a-quelques-heures-de-la-treve-du-nouvel-an_8350043.html",
-  "visuel": {
-   "decor": "ville",
-   "objets": [
-    "journal",
-    "drapeaux"
-   ],
-   "moment": "nuit"
-  }
- },
- {
-  "id": "meta-wang-excuses",
-  "sujet": "technologie",
-  "type": "article",
-  "source": "Euronews",
-  "date": "2026-12-30",
-  "approx": false,
-  "titre": "Meta : le patron de l'IA présente ses excuses",
-  "resume": "Alexandr Wang regrette un terme insultant envers les personnes handicapées, révélé par un enregistrement. Il estime que ses propos ont été sortis de leur contexte. En anglais.",
-  "url": "https://www.euronews.com/2026/12/30/metas-ai-chief-apologises-for-offensive-remarks-at-private-event",
-  "visuel": {
-   "decor": "interieur",
-   "objets": [
-    "micro",
-    "telephone"
-   ],
-   "moment": "soir"
-  }
- },
- {
-  "id": "wall-street-doutes-ia",
-  "sujet": "economie",
-  "type": "article",
-  "source": "Boursorama",
-  "date": "2026-12-30",
-  "approx": false,
-  "titre": "Wall Street recule sur des doutes autour de l'IA",
-  "resume": "Le S&P 500 perd 0,84 % et le Dow Jones 0,98 %. Une large majorité de responsables de la Fed juge que d'autres hausses de taux pourraient être nécessaires en 2027.",
-  "url": "https://www.boursorama.com/bourse/actualites/les-bourses-chutent-alors-que-l-incertitude-autour-de-l-ia-s-accentue-0a60ab786b5359f64d195fe21825a5f1",
-  "visuel": {
-   "decor": "ville",
-   "objets": [
-    "baisse",
-    "ordinateur"
    ],
    "moment": "nuit"
   }
@@ -289,22 +386,61 @@
   }
  },
  {
-  "id": "kim-cuba-nucleaire",
-  "sujet": "geopolitique",
+  "id": "lille-course-rapide",
+  "sujet": "sport",
   "type": "article",
-  "source": "Euronews",
-  "date": "2026-12-30",
+  "source": "u-Trail",
+  "date": "2026-12-29",
   "approx": false,
-  "titre": "Kim Jong Un condamne les frappes sur Cuba",
-  "resume": "Le dirigeant nord-coréen promet de continuer à développer son arsenal nucléaire et pose ses conditions à une reprise du dialogue avec Washington. En anglais.",
-  "url": "https://www.euronews.com/2026/12/30/north-korean-leader-condemns-us-attack-on-cuba-pledging-bigger-nuclear-arsenal-to-protect-",
+  "titre": "Course à pied : Lille, 2e ville la plus rapide",
+  "resume": "World Athletics la classe deuxième au monde pour ses courses sur route, hors marathon. Jimmy Gressier y a couru le 5 km en 12 min 51 s en avril.",
+  "url": "https://www2.u-trail.com/course-a-pied-cette-ville-francaise-est-la-deuxieme-plus-rapide-du-monde/",
+  "visuel": {
+   "decor": "ville",
+   "objets": [
+    "chrono",
+    "coureur"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "trois-decouvertes-2026",
+  "sujet": "sciences",
+  "type": "article",
+  "source": "RTBF",
+  "date": "2026-12-29",
+  "approx": false,
+  "titre": "Trois découvertes de 2026 passées inaperçues",
+  "resume": "Des horloges nucléaires, un virus modifié contre le mélanome étudié à la VUB et un embryon fossile d'environ 250 millions d'années.",
+  "url": "https://www.rtbf.be/article/trois-grandes-decouvertes-scientifiques-de-2026-dont-on-a-peu-parle-11830392",
   "visuel": {
    "decor": "interieur",
    "objets": [
-    "drapeaux",
-    "micro"
+    "microscope",
+    "chrono",
+    "livre"
    ],
    "moment": "soir"
+  }
+ },
+ {
+  "id": "lindvik-oberstdorf",
+  "sujet": "sport",
+  "type": "article",
+  "source": "Sports Infos",
+  "date": "2026-12-29",
+  "approx": false,
+  "titre": "Quatre Tremplins : Lindvik gagne à Oberstdorf",
+  "resume": "Le Norvégien devance Domen Prevc de 13,9 points. Chez les femmes, Eirin Maria Kvandal s'impose devant Nika Prevc. La suite se joue à Garmisch-Partenkirchen.",
+  "url": "https://www.ski-nordique.net/tournee-des-4-tremplins-2026-2027-programme-resultats-suivi-live/",
+  "visuel": {
+   "decor": "montagne",
+   "objets": [
+    "skieur",
+    "medaille"
+   ],
+   "moment": "nuit"
   }
  },
  {
@@ -346,43 +482,6 @@
   }
  },
  {
-  "id": "iss-reparation",
-  "sujet": "sciences",
-  "type": "article",
-  "source": "RTBF",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "ISS : une panne réparée en sortie spatiale",
-  "resume": "Des astronautes ont réussi à réparer une panne de la Station spatiale internationale lors d'une troisième sortie dans l'espace.",
-  "url": "https://www.rtbf.be/article/espace-reparation-reussie-lors-d-une-troisieme-sortie-spatiale-d-astronautes-pour-reparer-une-panne-sur-l-iss-11835749",
-  "visuel": {
-   "decor": "espace",
-   "objets": [
-    "astronaute",
-    "globe"
-   ]
-  }
- },
- {
-  "id": "avis-de-tempete",
-  "sujet": "culture",
-  "type": "article",
-  "source": "France Info",
-  "date": "2026-12-29",
-  "approx": true,
-  "titre": "« Avis de tempête » : Clavier, la Joconde et une crise",
-  "resume": "Christian Clavier signe une comédie qui mêle « La Joconde » et une crise diplomatique. France Info te présente le film.",
-  "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/avis-de-tempete-christian-clavier-fait-le-pari-de-faire-rire-avec-la-joconde-et-une-crise-diplomatique_8348519.html",
-  "visuel": {
-   "decor": "scene",
-   "objets": [
-    "tableau",
-    "cinema"
-   ],
-   "moment": "soir"
-  }
- },
- {
   "id": "cuba-reactions-monde",
   "sujet": "geopolitique",
   "type": "article",
@@ -417,101 +516,6 @@
     "barriere"
    ],
    "moment": "jour"
-  }
- },
- {
-  "id": "haaser-superg-bormio",
-  "sujet": "sport",
-  "type": "article",
-  "source": "Top Ski News",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Super-G de Bormio : Haaser devance les Suisses",
-  "resume": "L'Autrichien gagne avec 33 centièmes d'avance sur Rogentin. Odermatt partage la 3e place avec Hächler, et Giezendanner est le premier Français, 14e.",
-  "url": "https://topskinews.com/super-g-de-bormio-2026/",
-  "visuel": {
-   "decor": "montagne",
-   "objets": [
-    "skieur",
-    "chrono"
-   ],
-   "moment": "jour"
-  }
- },
- {
-  "id": "foret-algues-bresil",
-  "sujet": "sciences",
-  "type": "article",
-  "source": "Futura",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Une forêt d'algues géante au large du Brésil",
-  "resume": "Les chercheurs ont cartographié au moins 14 500 km² d'algues. Cet écosystème stockerait environ 50 000 tonnes de carbone par an.",
-  "url": "https://www.futura-sciences.com/planete/actualites/bresil-chercheurs-cartographient-foret-algues-14-500-km2-cest-plus-grande-foret-marine-tropicale-monde-plus-vaste-ile-france-prf21-140225/",
-  "visuel": {
-   "decor": "mer",
-   "objets": [
-    "goutte",
-    "globe"
-   ],
-   "moment": "jour"
-  }
- },
- {
-  "id": "oulu-capitale-culture",
-  "sujet": "culture",
-  "type": "article",
-  "source": "Euronews",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Oulu prépare la suite de son année culturelle",
-  "resume": "La ville finlandaise, capitale européenne de la culture en 2026, veut garder son élan avec Lumo, un festival d'art et de technologie. En anglais.",
-  "url": "https://www.euronews.com/2026/12/29/northern-exposure-finlands-oulu-has-big-ambitions-beyond-its-year-as-european-capital-of-c",
-  "visuel": {
-   "decor": "scene",
-   "objets": [
-    "micro",
-    "gens"
-   ],
-   "moment": "nuit"
-  }
- },
- {
-  "id": "google-code-vole",
-  "sujet": "technologie",
-  "type": "article",
-  "source": "RTBF",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Un pirate vole le code de deux IA de Google",
-  "resume": "Un pirate informatique a dérobé le code de deux modèles d'intelligence artificielle de Google.",
-  "url": "https://www.rtbf.be/article/cybersecurite-un-pirate-informatique-vole-le-code-de-deux-modeles-d-ia-de-google-11835737",
-  "visuel": {
-   "decor": "interieur",
-   "objets": [
-    "ordinateur",
-    "cadenas"
-   ],
-   "moment": "nuit"
-  }
- },
- {
-  "id": "ukraine-prisonniers",
-  "sujet": "geopolitique",
-  "type": "article",
-  "source": "France Info",
-  "date": "2026-12-29",
-  "approx": true,
-  "titre": "Ukraine-Russie : échange de 1 400 prisonniers confirmé",
-  "resume": "Donald Trump confirme un échange de 1 400 prisonniers russes et ukrainiens les 30 et 31 décembre, dans le cadre de la trêve du Nouvel An.",
-  "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-et-la-russie-annoncent-un-echange-de-700-prisonniers-fin-decembre_8348213.html",
-  "visuel": {
-   "decor": "route",
-   "objets": [
-    "gens",
-    "drapeaux"
-   ],
-   "moment": "aube"
   }
  },
  {
