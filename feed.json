@@ -1,5 +1,140 @@
 [
  {
+  "id": "marches-themes-2027",
+  "sujet": "economie",
+  "type": "article",
+  "source": "Euronews",
+  "date": "2026-12-31",
+  "approx": false,
+  "titre": "Marchés : ce qui devrait compter en 2027",
+  "resume": "L'IA, les hausses de taux et la présidentielle française domineront l'année. L'OCDE et la Fed tablent sur environ 3,2 % de croissance mondiale et 2,5 % aux États-Unis.",
+  "url": "https://fr.euronews.com/2026/12/31/lia-les-hausses-de-taux-et-lelection-presidentielle-francaise-faconnent-les-marches-en-202",
+  "visuel": {
+   "decor": "ville",
+   "objets": [
+    "globe",
+    "hausse",
+    "robot"
+   ],
+   "moment": "aube"
+  }
+ },
+ {
+  "id": "van-aert-diegem",
+  "sujet": "sport",
+  "type": "article",
+  "source": "RTBF",
+  "date": "2026-12-30",
+  "approx": false,
+  "titre": "Cyclo-cross : Wout van Aert s'impose à Diegem",
+  "resume": "Le Belge remporte la 50e édition du Superprestige de Diegem. Chez les femmes, la victoire revient à Lucinda Brand.",
+  "url": "https://www.rtbf.be/article/superprestige-de-diegem-lucinda-brand-s-impose-apres-un-cavalier-seul-11835990",
+  "visuel": {
+   "decor": "sentier",
+   "objets": [
+    "velo",
+    "gens"
+   ],
+   "moment": "nuit"
+  }
+ },
+ {
+  "id": "frappes-avant-treve",
+  "sujet": "geopolitique",
+  "type": "article",
+  "source": "France Info",
+  "date": "2026-12-30",
+  "approx": true,
+  "titre": "Ukraine : frappes mortelles à l'approche de la trêve",
+  "resume": "De nouvelles frappes ont fait des morts en Ukraine à quelques heures de la trêve du Nouvel An.",
+  "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-de-nouvelles-frappes-mortelles-a-quelques-heures-de-la-treve-du-nouvel-an_8350043.html",
+  "visuel": {
+   "decor": "ville",
+   "objets": [
+    "journal",
+    "drapeaux"
+   ],
+   "moment": "nuit"
+  }
+ },
+ {
+  "id": "meta-wang-excuses",
+  "sujet": "technologie",
+  "type": "article",
+  "source": "Euronews",
+  "date": "2026-12-30",
+  "approx": false,
+  "titre": "Meta : le patron de l'IA présente ses excuses",
+  "resume": "Alexandr Wang regrette un terme insultant envers les personnes handicapées, révélé par un enregistrement. Il estime que ses propos ont été sortis de leur contexte. En anglais.",
+  "url": "https://www.euronews.com/2026/12/30/metas-ai-chief-apologises-for-offensive-remarks-at-private-event",
+  "visuel": {
+   "decor": "interieur",
+   "objets": [
+    "micro",
+    "telephone"
+   ],
+   "moment": "soir"
+  }
+ },
+ {
+  "id": "wall-street-doutes-ia",
+  "sujet": "economie",
+  "type": "article",
+  "source": "Boursorama",
+  "date": "2026-12-30",
+  "approx": false,
+  "titre": "Wall Street recule sur des doutes autour de l'IA",
+  "resume": "Le S&P 500 perd 0,84 % et le Dow Jones 0,98 %. Une large majorité de responsables de la Fed juge que d'autres hausses de taux pourraient être nécessaires en 2027.",
+  "url": "https://www.boursorama.com/bourse/actualites/les-bourses-chutent-alors-que-l-incertitude-autour-de-l-ia-s-accentue-0a60ab786b5359f64d195fe21825a5f1",
+  "visuel": {
+   "decor": "ville",
+   "objets": [
+    "baisse",
+    "ordinateur"
+   ],
+   "moment": "nuit"
+  }
+ },
+ {
+  "id": "hubble-etoile-atmosphere",
+  "sujet": "sciences",
+  "type": "article",
+  "source": "Futura",
+  "date": "2026-12-30",
+  "approx": false,
+  "titre": "Une étoile siphonne l'atmosphère de sa planète",
+  "resume": "À 140 années-lumière, Hubble a repéré de l'hydrogène qui file d'une planète vers son étoile. Les auteurs y voient le premier exemple connu de ce type d'interaction magnétique.",
+  "url": "https://www.futura-sciences.com/sciences/actualites/exoplanetes-140-annees-lumiere-hubble-detecte-signes-phenomene-inedit-etoile-train-siphonner-atmosphere-planete-140556/",
+  "visuel": {
+   "decor": "espace",
+   "objets": [
+    "telescope",
+    "globe"
+   ],
+   "moment": "nuit"
+  }
+ },
+ {
+  "id": "gressier-madrid",
+  "sujet": "sport",
+  "type": "article",
+  "source": "u-Trail",
+  "date": "2026-12-30",
+  "approx": false,
+  "titre": "Jimmy Gressier vise la victoire au 10 km de Madrid",
+  "resume": "Le champion du monde 2025 du 10 000 m court ce 31 décembre, départ élite à 19 h 55. Il vise les 27 min 19 s de Mohamed Katir, mais le parcours descend trop pour un record officiel.",
+  "url": "https://www2.u-trail.com/10-km-de-madrid-apres-une-saison-2026-mitigee-jimmy-gressier-vise-la-victoire-ce-31-decembre/",
+  "visuel": {
+   "decor": "route",
+   "objets": [
+    "coureur",
+    "chrono",
+    "immeubles"
+   ],
+   "moment": "soir"
+  }
+ },
+ {
   "id": "ia-congres-fevrier",
   "sujet": "technologie",
   "type": "article",
@@ -17,25 +152,6 @@
     "micro"
    ],
    "moment": "jour"
-  }
- },
- {
-  "id": "kiev-avant-treve",
-  "sujet": "geopolitique",
-  "type": "article",
-  "source": "France 24",
-  "date": "2026-12-30",
-  "approx": false,
-  "titre": "Kiev attaquée juste avant la trêve du Nouvel An",
-  "resume": "La capitale ukrainienne a été visée quelques heures avant l'entrée en vigueur de la trêve du Nouvel An.",
-  "url": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions",
-  "visuel": {
-   "decor": "ville",
-   "objets": [
-    "journal",
-    "drapeaux"
-   ],
-   "moment": "nuit"
   }
  },
  {
@@ -78,41 +194,41 @@
   }
  },
  {
-  "id": "ayaneo-pocket-play",
-  "sujet": "technologie",
+  "id": "odermatt-shiffrin-impasse",
+  "sujet": "sport",
   "type": "article",
-  "source": "Clubic",
+  "source": "Top Ski News",
   "date": "2026-12-30",
   "approx": false,
-  "titre": "AYANEO ressuscite l'idée du Xperia Play",
-  "resume": "Un téléphone dont l'écran coulisse pour révéler des commandes de jeu : la campagne Kickstarter du Pocket Play est prévue pour janvier 2027. Le prix n'est pas encore connu.",
-  "url": "https://clubic.com/actualite-646054-le-xperia-play-avait-15-ans-d-avance-ayaneo-va-ressusciter-son-concept-des-janvier-2027.html",
+  "titre": "Ski : Odermatt et Shiffrin font l'impasse",
+  "resume": "Odermatt saute le géant de Kranjska Gora le 2 janvier pour préparer Adelboden. Shiffrin renonce au slalom de Flachau, après sa 111e victoire en Coupe du monde à Gosau.",
+  "url": "https://topskinews.com/odermatt-et-shiffrin-lart-de-limpasse/",
   "visuel": {
-   "decor": "interieur",
+   "decor": "montagne",
    "objets": [
-    "telephone",
-    "puce"
+    "skieur",
+    "barriere"
    ],
-   "moment": "nuit"
+   "moment": "aube"
   }
  },
  {
-  "id": "bourses-europe-2026",
-  "sujet": "economie",
+  "id": "oxford-infarctus-ia",
+  "sujet": "sciences",
   "type": "article",
   "source": "Euronews",
   "date": "2026-12-30",
   "approx": false,
-  "titre": "La Bourse bulgare a fait mieux que Wall Street",
-  "resume": "L'indice de Sofia gagne 95,5 % en 2026, contre 8 % pour le S&P 500. Sur 24 indices européens comparés, 21 battent l'indice américain. En anglais.",
-  "url": "https://www.euronews.com/2026/12/30/bulgarias-stock-market-beat-wall-street-how-did-the-rest-of-europe-fare-in-2026",
+  "titre": "Une IA pour repérer tôt le risque d'infarctus",
+  "resume": "Une équipe menée par Oxford détecte des signes de risque sur de simples scanners du cœur, avec 19 110 patients étudiés. D'autres recherches restent nécessaires avant un dépistage.",
+  "url": "https://fr.euronews.com/2026/12/30/des-chercheurs-doxford-creent-un-outil-dia-pour-predire-le-risque-dinfarctus-des-annees-av",
   "visuel": {
-   "decor": "ville",
+   "decor": "interieur",
    "objets": [
-    "hausse",
-    "globe"
+    "ordinateur",
+    "microscope"
    ],
-   "moment": "aube"
+   "moment": "jour"
   }
  },
  {
@@ -192,63 +308,6 @@
   }
  },
  {
-  "id": "new-balance-prototype",
-  "sujet": "sport",
-  "type": "article",
-  "source": "u-Trail",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "New Balance : un prototype autorisé fait débat",
-  "resume": "World Athletics valide une chaussure à la semelle évidée sous le milieu du pied. L'accord est provisoire et exclut certaines grandes compétitions.",
-  "url": "https://www2.u-trail.com/chaussures-de-running-world-athletics-a-autorise-un-nouveau-prototype-new-balance-qui-fait-polemique/",
-  "visuel": {
-   "decor": "piste",
-   "objets": [
-    "coureur",
-    "chrono"
-   ],
-   "moment": "jour"
-  }
- },
- {
-  "id": "glioblastome-trajectoires",
-  "sujet": "sciences",
-  "type": "article",
-  "source": "Futura",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Cancer du cerveau : une évolution moins chaotique",
-  "resume": "Des chercheurs ont analysé environ un million de cellules de glioblastome et montrent que leurs états suivent des trajectoires prévisibles.",
-  "url": "https://futura-sciences.com/sante/actualites/cancer-cerveau-on-croyait-chaotique-ce-cancer-cerveau-suit-fait-trajectoires-previsibles-montrent-chercheurs-k8p9-140493",
-  "visuel": {
-   "decor": "interieur",
-   "objets": [
-    "microscope",
-    "ordinateur"
-   ],
-   "moment": "jour"
-  }
- },
- {
-  "id": "tranchand-merrell",
-  "sujet": "sport",
-  "type": "article",
-  "source": "u-Trail",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Trail : Frédéric Tranchand quitte Merrell",
-  "resume": "Le champion du monde 2025 de trail court s'en va après deux saisons, marquées aussi par un titre européen et une victoire sur l'OCC. Son prochain sponsor n'est pas connu.",
-  "url": "https://www2.u-trail.com/le-champion-du-monde-de-trail-court-frederic-tranchand-quitte-merrell-apres-deux-saisons-exceptionnelles/",
-  "visuel": {
-   "decor": "sentier",
-   "objets": [
-    "coureur",
-    "medaille"
-   ],
-   "moment": "aube"
-  }
- },
- {
   "id": "albums-france-2026",
   "sujet": "culture",
   "type": "article",
@@ -268,22 +327,22 @@
   }
  },
  {
-  "id": "bandelettes-nasales",
+  "id": "tranchand-merrell",
   "sujet": "sport",
   "type": "article",
   "source": "u-Trail",
   "date": "2026-12-29",
   "approx": false,
-  "titre": "Courir avec une bandelette nasale, ça sert ?",
-  "resume": "Les études ne montrent pas de gain net de performance. Tu peux y gagner en confort, surtout si tu as le nez bouché.",
-  "url": "https://www2.u-trail.com/bandelettes-nasales-pour-courir-efficacite/",
+  "titre": "Trail : Frédéric Tranchand quitte Merrell",
+  "resume": "Le champion du monde 2025 de trail court s'en va après deux saisons, marquées aussi par un titre européen et une victoire sur l'OCC. Son prochain sponsor n'est pas connu.",
+  "url": "https://www2.u-trail.com/le-champion-du-monde-de-trail-court-frederic-tranchand-quitte-merrell-apres-deux-saisons-exceptionnelles/",
   "visuel": {
-   "decor": "route",
+   "decor": "sentier",
    "objets": [
     "coureur",
-    "arbre"
+    "medaille"
    ],
-   "moment": "soir"
+   "moment": "aube"
   }
  },
  {
@@ -399,44 +458,6 @@
   }
  },
  {
-  "id": "del-grosso-besancon",
-  "sujet": "sport",
-  "type": "article",
-  "source": "RTBF",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Cyclo-cross : Del Grosso gagne à Besançon",
-  "resume": "Le Néerlandais Tibor Del Grosso fait coup double : il remporte la manche de Coupe du monde et prend la tête du classement.",
-  "url": "https://www.rtbf.be/article/coup-double-pour-le-neerlandais-tibor-del-grosso-vainqueur-a-besancon-et-nouveau-leader-11835704",
-  "visuel": {
-   "decor": "sentier",
-   "objets": [
-    "velo",
-    "medaille"
-   ],
-   "moment": "jour"
-  }
- },
- {
-  "id": "immobilier-flandre",
-  "sujet": "economie",
-  "type": "article",
-  "source": "VRT NWS",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Immobilier : moins de ventes, prix en hausse",
-  "resume": "En Flandre, il se vend moins de logements, mais ils coûtent plus cher : une maison y vaut désormais 400.000 euros en moyenne. En néerlandais.",
-  "url": "https://vrt.be/vrtnws/nl/2026/12/29/vastgoedbarometer-afkoeling",
-  "visuel": {
-   "decor": "ville",
-   "objets": [
-    "immeubles",
-    "piece"
-   ],
-   "moment": "soir"
-  }
- },
- {
   "id": "oulu-capitale-culture",
   "sujet": "culture",
   "type": "article",
@@ -456,25 +477,6 @@
   }
  },
  {
-  "id": "ukraine-prisonniers",
-  "sujet": "geopolitique",
-  "type": "article",
-  "source": "France 24",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Kiev et Moscou vont échanger 700 prisonniers",
-  "resume": "L'Ukraine et la Russie annoncent toutes deux un échange de 700 prisonniers cette semaine.",
-  "url": "https://www.france24.com/fr/info-en-continu/20261229-kiev-et-moscou-annoncent-un-%C3%A9change-de-700-prisonniers-cette-semaine",
-  "visuel": {
-   "decor": "route",
-   "objets": [
-    "gens",
-    "drapeaux"
-   ],
-   "moment": "aube"
-  }
- },
- {
   "id": "google-code-vole",
   "sujet": "technologie",
   "type": "article",
@@ -491,6 +493,25 @@
     "cadenas"
    ],
    "moment": "nuit"
+  }
+ },
+ {
+  "id": "ukraine-prisonniers",
+  "sujet": "geopolitique",
+  "type": "article",
+  "source": "France Info",
+  "date": "2026-12-29",
+  "approx": true,
+  "titre": "Ukraine-Russie : échange de 1 400 prisonniers confirmé",
+  "resume": "Donald Trump confirme un échange de 1 400 prisonniers russes et ukrainiens les 30 et 31 décembre, dans le cadre de la trêve du Nouvel An.",
+  "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-et-la-russie-annoncent-un-echange-de-700-prisonniers-fin-decembre_8348213.html",
+  "visuel": {
+   "decor": "route",
+   "objets": [
+    "gens",
+    "drapeaux"
+   ],
+   "moment": "aube"
   }
  },
  {
@@ -547,25 +568,6 @@
     "piece",
     "journal"
    ]
-  }
- },
- {
-  "id": "dents-demence",
-  "sujet": "sciences",
-  "type": "article",
-  "source": "Futura",
-  "date": "2026-12-26",
-  "approx": false,
-  "titre": "Dents perdues et démence : un lien observé",
-  "resume": "Une étude japonaise a suivi 47 293 seniors pendant neuf ans : le risque est 27 % plus élevé chez ceux qui n'ont plus de dents. C'est une association, pas une preuve de cause.",
-  "url": "https://www.futura-sciences.com/sante/actualites/dents-demence-ce-nombre-dents-quil-vous-reste-revele-selon-etude-menee-47-293-seniors-pendant-9-ans-k8p9-140448/",
-  "visuel": {
-   "decor": "interieur",
-   "objets": [
-    "livre",
-    "gens"
-   ],
-   "moment": "jour"
   }
  },
  {
