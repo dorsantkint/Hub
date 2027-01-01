@@ -1,21 +1,135 @@
 [
  {
-  "id": "treve-nouvel-an-tient",
-  "sujet": "geopolitique",
+  "id": "nsa-chiffrement",
+  "sujet": "technologie",
   "type": "article",
-  "source": "France 24",
+  "source": "Futura",
   "date": "2027-01-01",
   "approx": false,
-  "titre": "Ukraine-Russie : la trêve du Nouvel An semble tenir",
-  "resume": "Les deux pays entrent en 2027 pendant la pause des combats. France 24 suit la journée en direct. En anglais.",
-  "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+  "titre": "Chiffrement : la NSA liste les systèmes à remplacer",
+  "resume": "Plusieurs algorithmes très répandus, dont ECDH P-256 et Ed25519, sont à abandonner en premier. L'article détaille le calendrier et les remplaçants conseillés.",
+  "url": "https://www.futura-sciences.com/tech/actualites/cryptographie-course-montre-lancee-nsa-revele-systemes-chiffrement-remplacer-face-progres-ia-140639/",
+  "visuel": {
+   "decor": "interieur",
+   "objets": [
+    "cadenas",
+    "puce"
+   ],
+   "moment": "nuit"
+  }
+ },
+ {
+  "id": "nys-forfait-baal",
+  "sujet": "sport",
+  "type": "article",
+  "source": "RTBF",
+  "date": "2027-01-01",
+  "approx": true,
+  "titre": "Cyclo-cross : Thibau Nys, malade, renonce à Baal",
+  "resume": "Il laisse Van der Poel et Van Aert se disputer le Grand Prix Sven Nys de ce 1er janvier. Nys avait déjà abandonné mardi à Besançon.",
+  "url": "https://www.rtbf.be/article/un-rival-de-moins-pour-van-der-poel-et-van-aert-thibau-nys-malade-renonce-au-cyclocross-de-baal-11836362",
+  "visuel": {
+   "decor": "sentier",
+   "objets": [
+    "velo",
+    "barriere"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "treve-violations-kiev",
+  "sujet": "geopolitique",
+  "type": "article",
+  "source": "France Info",
+  "date": "2027-01-01",
+  "approx": true,
+  "titre": "Ukraine : Kiev dénonce des violations de la trêve",
+  "resume": "L'armée ukrainienne accuse Moscou d'avoir tué au moins six personnes malgré la trêve du Nouvel An.",
+  "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html",
   "visuel": {
    "decor": "ville",
    "objets": [
-    "drapeaux",
-    "journal"
+    "journal",
+    "drapeaux"
    ],
    "moment": "aube"
+  }
+ },
+ {
+  "id": "mayas-mercure",
+  "sujet": "sciences",
+  "type": "article",
+  "source": "Futura",
+  "date": "2027-01-01",
+  "approx": false,
+  "titre": "Les Mayas ont laissé du mercure au fond des lacs",
+  "resume": "Plus de 2 000 ans de sédiments ont été étudiés au Yucatán. Les pics de mercure suivent l'activité maya et viendraient du cinabre, un pigment rouge.",
+  "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-sous-boue-deux-lacs-yucatan-chercheurs-decouvrent-pollution-mercure-laissee-mayas-k8p9-140522/",
+  "visuel": {
+   "decor": "foret",
+   "objets": [
+    "goutte",
+    "microscope"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "effet-janvier-or",
+  "sujet": "economie",
+  "type": "article",
+  "source": "Euronews",
+  "date": "2027-01-01",
+  "approx": false,
+  "titre": "Bourse : que vaut vraiment l'« effet janvier » ?",
+  "resume": "Sur vingt ans, l'or a gagné en moyenne 3,6 % en janvier, contre 0,5 % pour le S&P 500. Ces moyennes ne disent rien de sûr pour 2027. En anglais.",
+  "url": "https://www.euronews.com/2027/01/01/january-effect-could-gold-and-copper-lead-markets-higher-in-2027",
+  "visuel": {
+   "decor": "ville",
+   "objets": [
+    "piece",
+    "hausse"
+   ],
+   "moment": "aube"
+  }
+ },
+ {
+  "id": "xpeng-robots",
+  "sujet": "technologie",
+  "type": "article",
+  "source": "Clubic",
+  "date": "2027-01-01",
+  "approx": false,
+  "titre": "XPeng voit ses robots rapporter plus que ses voitures",
+  "resume": "Le patron du constructeur chinois pense que les humanoïdes rapporteront davantage d'ici 3 à 4 ans. La production en série de son robot Iron doit commencer ce mois-ci.",
+  "url": "https://www.clubic.com/actualite-646390-xpeng-ses-robots-humanoides-bientot-plus-rentables-que-ses-voitures.html",
+  "visuel": {
+   "decor": "industrie",
+   "objets": [
+    "robot",
+    "voiture"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "route-66-sieurac",
+  "sujet": "sport",
+  "type": "article",
+  "source": "u-Trail",
+  "date": "2027-01-01",
+  "approx": false,
+  "titre": "À 66 ans, il parcourt la Route 66 à pied en 79 jours",
+  "resume": "Josyan Sieurac a couvert 3 900 km de Chicago à Santa Monica, seul et sans assistance. Il revendique un record du monde, pas encore homologué.",
+  "url": "https://www2.u-trail.com/record-du-monde-a-66-ans-josyan-sieurac-parcourt-les-3-900-km-de-la-route-66-en-79-jours-soit-lequivalent-de-92-marathons/",
+  "visuel": {
+   "decor": "route",
+   "objets": [
+    "coureur",
+    "soleilnuage"
+   ],
+   "moment": "soir"
   }
  },
  {
@@ -57,26 +171,6 @@
   }
  },
  {
-  "id": "gressier-vainqueur-madrid",
-  "sujet": "sport",
-  "type": "article",
-  "source": "u-Trail",
-  "date": "2026-12-31",
-  "approx": false,
-  "titre": "Jimmy Gressier gagne le 10 km de Madrid en 27 min 05 s",
-  "resume": "Il bat de 14 secondes le temps de Mohamed Katir, meilleur chrono européen sur ce parcours, trop descendant pour un record officiel. Marta García gagne chez les femmes pour la troisième fois de suite.",
-  "url": "https://www2.u-trail.com/resultat-10-km-de-madrid-san-silvestre-vallecana-2026-jimmy-gressier-simpose-en-2705-et-efface-le-chrono-de-mohamed-katir/",
-  "visuel": {
-   "decor": "route",
-   "objets": [
-    "coureur",
-    "medaille",
-    "immeubles"
-   ],
-   "moment": "nuit"
-  }
- },
- {
   "id": "alzheimer-prise-de-sang",
   "sujet": "sciences",
   "type": "article",
@@ -91,45 +185,6 @@
    "objets": [
     "goutte",
     "microscope"
-   ],
-   "moment": "jour"
-  }
- },
- {
-  "id": "wall-street-emploi-janvier",
-  "sujet": "economie",
-  "type": "article",
-  "source": "Boursorama",
-  "date": "2026-12-31",
-  "approx": false,
-  "titre": "Wall Street : l'emploi américain, premier test de 2027",
-  "resume": "Le rapport de décembre sort le 8 janvier : les analystes attendent 67 000 créations de postes. Le S&P 500 a gagné environ 6 % en 2026.",
-  "url": "https://www.boursorama.com/bourse/actualites/la-semaine-a-venir-a-wall-street-les-chiffres-de-l-emploi-pourraient-donner-un-coup-de-fouet-aux-actions-americaines-debut-2027-461476f784570188b8c7ffca900585b8",
-  "visuel": {
-   "decor": "ville",
-   "objets": [
-    "immeubles",
-    "gens",
-    "hausse"
-   ],
-   "moment": "aube"
-  }
- },
- {
-  "id": "culture-dix-rendez-vous-2027",
-  "sujet": "culture",
-  "type": "article",
-  "source": "France Info",
-  "date": "2026-12-31",
-  "approx": true,
-  "titre": "Dix rendez-vous culturels attendus en 2027",
-  "resume": "La tournée d'Oasis, un nouveau « Star Wars », une exposition Billie Holiday : France Info a fait sa sélection.",
-  "url": "https://www.franceinfo.fr/culture/tournee-oasis-nouveau-star-wars-exposition-billie-holiday-dix-evenements-culturels-attendus-en-2027_8341667.html",
-  "visuel": {
-   "decor": "interieur",
-   "objets": [
-    "tableau",
-    "cinema"
    ],
    "moment": "jour"
   }
@@ -155,20 +210,40 @@
   }
  },
  {
-  "id": "van-der-poel-baal",
+  "id": "gressier-vainqueur-madrid",
   "sujet": "sport",
   "type": "article",
-  "source": "Vélo 101",
+  "source": "u-Trail",
   "date": "2026-12-31",
   "approx": false,
-  "titre": "Cyclo-cross : Van der Poel défie Van Aert à Baal",
-  "resume": "Il s'est ajouté au Grand Prix Sven Nys de ce 1er janvier, une course qu'il a déjà gagnée six fois. C'est leur quatrième duel de l'hiver.",
-  "url": "https://www.velo101.com/actualite/cyclo-cross/mathieu-van-der-poel-sinvite-a-baal-face-a-van-aert/",
+  "titre": "Jimmy Gressier gagne le 10 km de Madrid en 27 min 05 s",
+  "resume": "Il bat de 14 secondes le temps de Mohamed Katir, meilleur chrono européen sur ce parcours, trop descendant pour un record officiel. Marta García gagne chez les femmes pour la troisième fois de suite.",
+  "url": "https://www2.u-trail.com/resultat-10-km-de-madrid-san-silvestre-vallecana-2026-jimmy-gressier-simpose-en-2705-et-efface-le-chrono-de-mohamed-katir/",
   "visuel": {
-   "decor": "sentier",
+   "decor": "route",
    "objets": [
-    "velo",
-    "chrono"
+    "coureur",
+    "medaille",
+    "immeubles"
+   ],
+   "moment": "nuit"
+  }
+ },
+ {
+  "id": "culture-dix-rendez-vous-2027",
+  "sujet": "culture",
+  "type": "article",
+  "source": "France Info",
+  "date": "2026-12-31",
+  "approx": true,
+  "titre": "Dix rendez-vous culturels attendus en 2027",
+  "resume": "La tournée d'Oasis, un nouveau « Star Wars », une exposition Billie Holiday : France Info a fait sa sélection.",
+  "url": "https://www.franceinfo.fr/culture/tournee-oasis-nouveau-star-wars-exposition-billie-holiday-dix-evenements-culturels-attendus-en-2027_8341667.html",
+  "visuel": {
+   "decor": "interieur",
+   "objets": [
+    "tableau",
+    "cinema"
    ],
    "moment": "jour"
   }
@@ -232,25 +307,6 @@
   }
  },
  {
-  "id": "pop-culture-2026",
-  "sujet": "culture",
-  "type": "article",
-  "source": "RTBF",
-  "date": "2026-12-31",
-  "approx": true,
-  "titre": "Pop culture : les moments forts de 2026",
-  "resume": "De la mort de Clint Eastwood aux huit prix de GTA VI aux Game Awards, la RTBF te résume l'année en musique, cinéma et jeux vidéo.",
-  "url": "https://www.rtbf.be/article/musique-cinema-people-retour-sur-les-moments-forts-de-la-pop-culture-qui-ont-marque-2026-11833906",
-  "visuel": {
-   "decor": "scene",
-   "objets": [
-    "cinema",
-    "micro"
-   ],
-   "moment": "soir"
-  }
- },
- {
   "id": "trump-iran-frappes",
   "sujet": "geopolitique",
   "type": "article",
@@ -267,6 +323,25 @@
     "drapeaux"
    ],
    "moment": "nuit"
+  }
+ },
+ {
+  "id": "series-janvier-2027",
+  "sujet": "culture",
+  "type": "article",
+  "source": "France Info",
+  "date": "2026-12-30",
+  "approx": true,
+  "titre": "Séries : ce qui t'attend en janvier 2027",
+  "resume": "« La ville nous appartient », « The Pitt » ou « Neuromancien » : France Info passe en revue les séries du mois.",
+  "url": "https://www.franceinfo.fr/culture/series/la-ville-nous-appartient-the-pitt-neuromancien-quelles-series-vous-attendent-en-janvier-2027_8348663.html",
+  "visuel": {
+   "decor": "interieur",
+   "objets": [
+    "cinema",
+    "ordinateur"
+   ],
+   "moment": "soir"
   }
  },
  {
@@ -366,25 +441,6 @@
   }
  },
  {
-  "id": "oxford-infarctus-ia",
-  "sujet": "sciences",
-  "type": "article",
-  "source": "Euronews",
-  "date": "2026-12-30",
-  "approx": false,
-  "titre": "Une IA pour repérer tôt le risque d'infarctus",
-  "resume": "Une équipe menée par Oxford détecte des signes de risque sur de simples scanners du cœur, avec 19 110 patients étudiés. D'autres recherches restent nécessaires avant un dépistage.",
-  "url": "https://fr.euronews.com/2026/12/30/des-chercheurs-doxford-creent-un-outil-dia-pour-predire-le-risque-dinfarctus-des-annees-av",
-  "visuel": {
-   "decor": "interieur",
-   "objets": [
-    "ordinateur",
-    "microscope"
-   ],
-   "moment": "jour"
-  }
- },
- {
   "id": "cinema-entrees-2026",
   "sujet": "culture",
   "type": "article",
@@ -423,42 +479,22 @@
   }
  },
  {
-  "id": "annee-tech-2027",
-  "sujet": "technologie",
+  "id": "concert-vienne-2027",
+  "sujet": "culture",
   "type": "article",
   "source": "RTBF",
   "date": "2026-12-29",
-  "approx": true,
-  "titre": "iPhone, GTA VI Online, prix : l'année tech 2027",
-  "resume": "L'iPhone fête ses 20 ans et GTA VI attend son mode en ligne. Le cabinet IDC prévoit des smartphones, tablettes et PC 10 à 30 % plus chers.",
-  "url": "https://www.rtbf.be/article/les-20-ans-de-l-iphone-gta-vi-online-et-des-appareils-toujours-plus-chers-de-quoi-sera-faite-l-annee-tech-2027-11835693",
-  "visuel": {
-   "decor": "ville",
-   "objets": [
-    "telephone",
-    "hausse",
-    "puce"
-   ],
-   "moment": "soir"
-  }
- },
- {
-  "id": "albums-france-2026",
-  "sujet": "culture",
-  "type": "article",
-  "source": "France Info",
-  "date": "2026-12-29",
-  "approx": true,
-  "titre": "Musique : huit albums français dans le top 10",
-  "resume": "En 2026, huit des dix albums les plus écoutés en France sont français. Disiz et Theodora, Nono La Grinta et PLK figurent parmi les titres phares.",
-  "url": "https://www.franceinfo.fr/culture/musique/la-production-musicale-francaise-confirme-son-ancrage-en-2026-avec-huit-albums-tricolores-parmi-les-dix-les-plus-ecoutes_8349071.html",
+  "approx": false,
+  "titre": "Concert du Nouvel An : Vienne met Chaminade à l'honneur",
+  "resume": "Tugan Sokhiev dirige pour la première fois ce rendez-vous, avec une œuvre de Cécile Chaminade parmi les Strauss. Rediffusion ce 1er janvier à 20 h 35 sur La Trois.",
+  "url": "https://www.rtbf.be/article/concert-du-nouvel-an-2027-a-vienne-tugan-sokhiev-a-la-baguette-cecile-chaminade-parmi-les-strauss-11835538",
   "visuel": {
    "decor": "scene",
    "objets": [
-    "micro",
-    "guitare"
+    "gens",
+    "fleur"
    ],
-   "moment": "soir"
+   "moment": "jour"
   }
  },
  {
@@ -481,6 +517,26 @@
   }
  },
  {
+  "id": "annee-tech-2027",
+  "sujet": "technologie",
+  "type": "article",
+  "source": "RTBF",
+  "date": "2026-12-29",
+  "approx": true,
+  "titre": "iPhone, GTA VI Online, prix : l'année tech 2027",
+  "resume": "L'iPhone fête ses 20 ans et GTA VI attend son mode en ligne. Le cabinet IDC prévoit des smartphones, tablettes et PC 10 à 30 % plus chers.",
+  "url": "https://www.rtbf.be/article/les-20-ans-de-l-iphone-gta-vi-online-et-des-appareils-toujours-plus-chers-de-quoi-sera-faite-l-annee-tech-2027-11835693",
+  "visuel": {
+   "decor": "ville",
+   "objets": [
+    "telephone",
+    "hausse",
+    "puce"
+   ],
+   "moment": "soir"
+  }
+ },
+ {
   "id": "cuba-reactions-monde",
   "sujet": "geopolitique",
   "type": "article",
@@ -496,44 +552,6 @@
     "globe",
     "drapeaux"
    ]
-  }
- },
- {
-  "id": "grece-reseaux-sociaux",
-  "sujet": "technologie",
-  "type": "article",
-  "source": "RTBF",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Grèce : pas de réseaux sociaux avant 15 ans",
-  "resume": "L'interdiction entre en vigueur le 1er janvier pour les moins de 15 ans.",
-  "url": "https://www.rtbf.be/article/grece-les-reseaux-sociaux-interdits-aux-moins-de-15-ans-a-partir-du-1er-janvier-11835717",
-  "visuel": {
-   "decor": "ville",
-   "objets": [
-    "telephone",
-    "barriere"
-   ],
-   "moment": "jour"
-  }
- },
- {
-  "id": "vinyle-cd",
-  "sujet": "culture",
-  "type": "article",
-  "source": "RTBF",
-  "date": "2026-12-28",
-  "approx": false,
-  "titre": "Le vinyle pourrait dépasser le CD dès 2027",
-  "resume": "C'est le scénario attendu au Royaume-Uni après 19 ans de croissance. En Belgique, il rapporte déjà plus que le CD depuis 2022.",
-  "url": "https://www.rtbf.be/article/le-vinyle-pourrait-detroner-le-cd-au-royaume-uni-en-2027-et-en-belgique-11835385",
-  "visuel": {
-   "decor": "interieur",
-   "objets": [
-    "guitare",
-    "hausse"
-   ],
-   "moment": "soir"
   }
  },
  {
@@ -553,24 +571,6 @@
     "arbre"
    ],
    "moment": "nuit"
-  }
- },
- {
-  "id": "changements-2027",
-  "sujet": "economie",
-  "type": "article",
-  "source": "RTBF",
-  "date": "2026-12-28",
-  "approx": false,
-  "titre": "Salaires, impôts, tarifs : ce qui change au 1er janvier",
-  "resume": "Indexation de 4,35 % pour plus de 500 000 travailleurs, quotité exemptée d'impôt relevée et malus pension : le tour des nouveautés belges.",
-  "url": "https://www.rtbf.be/article/abonnements-salaires-primes-impots-tarifs-tout-ce-qui-change-au-1er-janvier-pour-votre-portefeuille-en-2027-11835127",
-  "visuel": {
-   "decor": "interieur",
-   "objets": [
-    "piece",
-    "journal"
-   ]
   }
  },
  {
