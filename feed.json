@@ -1,5 +1,140 @@
 [
  {
+  "id": "treve-nouvel-an-tient",
+  "sujet": "geopolitique",
+  "type": "article",
+  "source": "France 24",
+  "date": "2027-01-01",
+  "approx": false,
+  "titre": "Ukraine-Russie : la trêve du Nouvel An semble tenir",
+  "resume": "Les deux pays entrent en 2027 pendant la pause des combats. France 24 suit la journée en direct. En anglais.",
+  "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold",
+  "visuel": {
+   "decor": "ville",
+   "objets": [
+    "drapeaux",
+    "journal"
+   ],
+   "moment": "aube"
+  }
+ },
+ {
+  "id": "albums-francophones-2027",
+  "sujet": "culture",
+  "type": "article",
+  "source": "RTBF",
+  "date": "2027-01-01",
+  "approx": true,
+  "titre": "Les albums francophones attendus en 2027",
+  "resume": "Eddy de Pretto ouvre le bal le 8 janvier, Axelle Red suit le 12 mars et Loïc Nottet prépare aussi un disque. Un album français de Céline Dion est espéré, sans date officielle.",
+  "url": "https://www.rtbf.be/article/2027-en-musique-quels-sont-les-albums-francophones-a-ne-pas-manquer-cette-annee-11830046",
+  "visuel": {
+   "decor": "scene",
+   "objets": [
+    "guitare",
+    "micro"
+   ],
+   "moment": "soir"
+  }
+ },
+ {
+  "id": "cuivre-droits-douane",
+  "sujet": "economie",
+  "type": "article",
+  "source": "Boursorama",
+  "date": "2026-12-31",
+  "approx": false,
+  "titre": "Cuivre : Trump annonce 15 % de droits de douane",
+  "resume": "La taxe vise le cuivre raffiné importé aux États-Unis dès le 1er janvier et doit passer à 30 % un an plus tard. Wall Street a fini l'année en baisse, le S&P 500 perdant 0,9 %.",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-trump-ravive-les-craintes-inflationnistes-avant-le-nouvel-an-7dd43037aa488105e140c68e3b510c6e",
+  "visuel": {
+   "decor": "industrie",
+   "objets": [
+    "port",
+    "hausse"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "gressier-vainqueur-madrid",
+  "sujet": "sport",
+  "type": "article",
+  "source": "u-Trail",
+  "date": "2026-12-31",
+  "approx": false,
+  "titre": "Jimmy Gressier gagne le 10 km de Madrid en 27 min 05 s",
+  "resume": "Il bat de 14 secondes le temps de Mohamed Katir, meilleur chrono européen sur ce parcours, trop descendant pour un record officiel. Marta García gagne chez les femmes pour la troisième fois de suite.",
+  "url": "https://www2.u-trail.com/resultat-10-km-de-madrid-san-silvestre-vallecana-2026-jimmy-gressier-simpose-en-2705-et-efface-le-chrono-de-mohamed-katir/",
+  "visuel": {
+   "decor": "route",
+   "objets": [
+    "coureur",
+    "medaille",
+    "immeubles"
+   ],
+   "moment": "nuit"
+  }
+ },
+ {
+  "id": "alzheimer-prise-de-sang",
+  "sujet": "sciences",
+  "type": "article",
+  "source": "Futura",
+  "date": "2026-12-31",
+  "approx": false,
+  "titre": "Alzheimer : une prise de sang pour aider au diagnostic",
+  "resume": "Étudié chez 3 345 patients, le test positif est confirmé dans 94 % des cas du groupe principal. Il vise les personnes qui ont déjà des troubles, et environ un résultat sur cinq reste incertain.",
+  "url": "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-troubles-memoire-simple-prise-sang-pourrait-changer-diagnostic-maladie-alzheimer-140597/",
+  "visuel": {
+   "decor": "interieur",
+   "objets": [
+    "goutte",
+    "microscope"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "wall-street-emploi-janvier",
+  "sujet": "economie",
+  "type": "article",
+  "source": "Boursorama",
+  "date": "2026-12-31",
+  "approx": false,
+  "titre": "Wall Street : l'emploi américain, premier test de 2027",
+  "resume": "Le rapport de décembre sort le 8 janvier : les analystes attendent 67 000 créations de postes. Le S&P 500 a gagné environ 6 % en 2026.",
+  "url": "https://www.boursorama.com/bourse/actualites/la-semaine-a-venir-a-wall-street-les-chiffres-de-l-emploi-pourraient-donner-un-coup-de-fouet-aux-actions-americaines-debut-2027-461476f784570188b8c7ffca900585b8",
+  "visuel": {
+   "decor": "ville",
+   "objets": [
+    "immeubles",
+    "gens",
+    "hausse"
+   ],
+   "moment": "aube"
+  }
+ },
+ {
+  "id": "culture-dix-rendez-vous-2027",
+  "sujet": "culture",
+  "type": "article",
+  "source": "France Info",
+  "date": "2026-12-31",
+  "approx": true,
+  "titre": "Dix rendez-vous culturels attendus en 2027",
+  "resume": "La tournée d'Oasis, un nouveau « Star Wars », une exposition Billie Holiday : France Info a fait sa sélection.",
+  "url": "https://www.franceinfo.fr/culture/tournee-oasis-nouveau-star-wars-exposition-billie-holiday-dix-evenements-culturels-attendus-en-2027_8341667.html",
+  "visuel": {
+   "decor": "interieur",
+   "objets": [
+    "tableau",
+    "cinema"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
   "id": "firefox-dma",
   "sujet": "technologie",
   "type": "article",
@@ -20,22 +155,22 @@
   }
  },
  {
-  "id": "treve-nouvel-an",
-  "sujet": "geopolitique",
+  "id": "van-der-poel-baal",
+  "sujet": "sport",
   "type": "article",
-  "source": "Euronews",
+  "source": "Vélo 101",
   "date": "2026-12-31",
   "approx": false,
-  "titre": "Ukraine-Russie : la trêve du Nouvel An a commencé",
-  "resume": "Négociée par Washington, elle doit durer 48 heures, jusqu'au 1er janvier au soir. 350 prisonniers de guerre ont été échangés mercredi.",
-  "url": "https://fr.euronews.com/2026/12/31/russie-ukraine-une-treve-negociee-par-washington-entre-en-vigueur-pour-le-nouvel-an",
+  "titre": "Cyclo-cross : Van der Poel défie Van Aert à Baal",
+  "resume": "Il s'est ajouté au Grand Prix Sven Nys de ce 1er janvier, une course qu'il a déjà gagnée six fois. C'est leur quatrième duel de l'hiver.",
+  "url": "https://www.velo101.com/actualite/cyclo-cross/mathieu-van-der-poel-sinvite-a-baal-face-a-van-aert/",
   "visuel": {
-   "decor": "champ",
+   "decor": "sentier",
    "objets": [
-    "drapeaux",
-    "journal"
+    "velo",
+    "chrono"
    ],
-   "moment": "aube"
+   "moment": "jour"
   }
  },
  {
@@ -135,45 +270,6 @@
   }
  },
  {
-  "id": "hiresweet-linkedin",
-  "sujet": "technologie",
-  "type": "article",
-  "source": "Clubic",
-  "date": "2026-12-31",
-  "approx": false,
-  "titre": "Recrutement par IA : HireSweet gagne en appel",
-  "resume": "Son concurrent Talent Club l'accusait d'aspirer les données de LinkedIn. La cour d'appel de Paris rejette la demande, faute de preuve technique.",
-  "url": "https://www.clubic.com/actualite-646309-une-entreprise-qui-promettait-d-automatiser-la-chasse-aux-candidats-avec-l-ia-accusee-de-siphonner-linkedin-et-trainee-en-justice.html",
-  "visuel": {
-   "decor": "interieur",
-   "objets": [
-    "robot",
-    "gens"
-   ],
-   "moment": "jour"
-  }
- },
- {
-  "id": "marches-themes-2027",
-  "sujet": "economie",
-  "type": "article",
-  "source": "Euronews",
-  "date": "2026-12-31",
-  "approx": false,
-  "titre": "Marchés : ce qui devrait compter en 2027",
-  "resume": "L'IA, les hausses de taux et la présidentielle française domineront l'année. L'OCDE et la Fed tablent sur environ 3,2 % de croissance mondiale et 2,5 % aux États-Unis.",
-  "url": "https://fr.euronews.com/2026/12/31/lia-les-hausses-de-taux-et-lelection-presidentielle-francaise-faconnent-les-marches-en-202",
-  "visuel": {
-   "decor": "ville",
-   "objets": [
-    "globe",
-    "hausse",
-    "robot"
-   ],
-   "moment": "aube"
-  }
- },
- {
   "id": "van-aert-diegem",
   "sujet": "sport",
   "type": "article",
@@ -212,26 +308,6 @@
   }
  },
  {
-  "id": "gressier-madrid",
-  "sujet": "sport",
-  "type": "article",
-  "source": "u-Trail",
-  "date": "2026-12-30",
-  "approx": false,
-  "titre": "Jimmy Gressier vise la victoire au 10 km de Madrid",
-  "resume": "Le champion du monde 2025 du 10 000 m court ce 31 décembre, départ élite à 19 h 55. Il vise les 27 min 19 s de Mohamed Katir, mais le parcours descend trop pour un record officiel.",
-  "url": "https://www2.u-trail.com/10-km-de-madrid-apres-une-saison-2026-mitigee-jimmy-gressier-vise-la-victoire-ce-31-decembre/",
-  "visuel": {
-   "decor": "route",
-   "objets": [
-    "coureur",
-    "chrono",
-    "immeubles"
-   ],
-   "moment": "soir"
-  }
- },
- {
   "id": "ia-congres-fevrier",
   "sujet": "technologie",
   "type": "article",
@@ -249,26 +325,6 @@
     "micro"
    ],
    "moment": "jour"
-  }
- },
- {
-  "id": "cac40-bilan-2026",
-  "sujet": "economie",
-  "type": "article",
-  "source": "Boursorama",
-  "date": "2026-12-30",
-  "approx": false,
-  "titre": "CAC 40 : les gagnants et les perdants de 2026",
-  "resume": "STMicroelectronics finit en tête avec environ +88 %, tandis que Stellantis perd près de 69 % et que le luxe recule nettement. Tu y trouves le bilan de l'année, valeur par valeur.",
-  "url": "https://www.boursorama.com/bourse/actualites/les-gagnants-et-les-perdants-du-cac-40-en-2026-333f3dd540380d2ebeb96bf6541b4629",
-  "visuel": {
-   "decor": "ville",
-   "objets": [
-    "baisse",
-    "puce",
-    "immeubles"
-   ],
-   "moment": "soir"
   }
  },
  {
@@ -348,25 +404,6 @@
   }
  },
  {
-  "id": "robots-allemagne",
-  "sujet": "technologie",
-  "type": "article",
-  "source": "Euronews",
-  "date": "2026-12-30",
-  "approx": false,
-  "titre": "Robots humanoïdes : la carte à jouer de l'Allemagne",
-  "resume": "La Chine domine les livraisons, mais une étude voit une chance pour les fournisseurs allemands : articulations, mains et capteurs. Un humanoïde compte plus de 40 articulations.",
-  "url": "https://fr.euronews.com/2026/12/30/les-articulations-et-les-mains-des-robots-humanoides-sont-une-chance-pour-lallemagne",
-  "visuel": {
-   "decor": "industrie",
-   "objets": [
-    "robot",
-    "puce"
-   ],
-   "moment": "jour"
-  }
- },
- {
   "id": "inflation-ue-2027",
   "sujet": "economie",
   "type": "article",
@@ -386,61 +423,23 @@
   }
  },
  {
-  "id": "lille-course-rapide",
-  "sujet": "sport",
-  "type": "article",
-  "source": "u-Trail",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Course à pied : Lille, 2e ville la plus rapide",
-  "resume": "World Athletics la classe deuxième au monde pour ses courses sur route, hors marathon. Jimmy Gressier y a couru le 5 km en 12 min 51 s en avril.",
-  "url": "https://www2.u-trail.com/course-a-pied-cette-ville-francaise-est-la-deuxieme-plus-rapide-du-monde/",
-  "visuel": {
-   "decor": "ville",
-   "objets": [
-    "chrono",
-    "coureur"
-   ],
-   "moment": "jour"
-  }
- },
- {
-  "id": "trois-decouvertes-2026",
-  "sujet": "sciences",
+  "id": "annee-tech-2027",
+  "sujet": "technologie",
   "type": "article",
   "source": "RTBF",
   "date": "2026-12-29",
-  "approx": false,
-  "titre": "Trois découvertes de 2026 passées inaperçues",
-  "resume": "Des horloges nucléaires, un virus modifié contre le mélanome étudié à la VUB et un embryon fossile d'environ 250 millions d'années.",
-  "url": "https://www.rtbf.be/article/trois-grandes-decouvertes-scientifiques-de-2026-dont-on-a-peu-parle-11830392",
+  "approx": true,
+  "titre": "iPhone, GTA VI Online, prix : l'année tech 2027",
+  "resume": "L'iPhone fête ses 20 ans et GTA VI attend son mode en ligne. Le cabinet IDC prévoit des smartphones, tablettes et PC 10 à 30 % plus chers.",
+  "url": "https://www.rtbf.be/article/les-20-ans-de-l-iphone-gta-vi-online-et-des-appareils-toujours-plus-chers-de-quoi-sera-faite-l-annee-tech-2027-11835693",
   "visuel": {
-   "decor": "interieur",
+   "decor": "ville",
    "objets": [
-    "microscope",
-    "chrono",
-    "livre"
+    "telephone",
+    "hausse",
+    "puce"
    ],
    "moment": "soir"
-  }
- },
- {
-  "id": "lindvik-oberstdorf",
-  "sujet": "sport",
-  "type": "article",
-  "source": "Sports Infos",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Quatre Tremplins : Lindvik gagne à Oberstdorf",
-  "resume": "Le Norvégien devance Domen Prevc de 13,9 points. Chez les femmes, Eirin Maria Kvandal s'impose devant Nika Prevc. La suite se joue à Garmisch-Partenkirchen.",
-  "url": "https://www.ski-nordique.net/tournee-des-4-tremplins-2026-2027-programme-resultats-suivi-live/",
-  "visuel": {
-   "decor": "montagne",
-   "objets": [
-    "skieur",
-    "medaille"
-   ],
-   "moment": "nuit"
   }
  },
  {
