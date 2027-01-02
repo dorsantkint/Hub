@@ -1,14 +1,14 @@
 [
  {
-  "id": "iran-frappes-janvier",
+  "id": "iran-reprise-guerre-2-janvier",
   "sujet": "geopolitique",
   "type": "article",
   "source": "Boursorama",
   "date": "2027-01-02",
   "approx": false,
-  "titre": "Iran : nouvelles frappes des États-Unis et d'Israël",
-  "resume": "Le guide suprême Mojtaba Khamenei figurait parmi les cibles, selon des sources citées par Reuters. Son sort n'est pas confirmé, et Téhéran menace les terminaux pétroliers du Golfe.",
-  "url": "https://www.boursorama.com/actualite-economique/actualites/les-etats-unis-et-israel-frappent-l-iran-dans-une-escalade-majeure-de-la-guerre-vieille-de-dix-mois-0af6316b1cd751f84bf81dad0d8e18f0",
+  "titre": "Iran : la guerre reprend et s'étend dans la région",
+  "resume": "Après des mois d'accalmie, les frappes américaines et israéliennes ont fait au moins 97 morts, selon le ministère iranien de la Santé. Téhéran a riposté contre Israël et plusieurs pays du Golfe ; le sort du guide suprême reste inconnu.",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/la-guerre-embrase-a-nouveau-le-moyen-orient-apres-la-reprise-des-frappes-israelo-americaines-sur-l-iran-7eecc3fffaaef98f97d1ec8442596f23",
   "visuel": {
    "decor": "ville",
    "objets": [
@@ -16,6 +16,101 @@
     "drapeaux"
    ],
    "moment": "nuit"
+  }
+ },
+ {
+  "id": "tour-de-ski-svahn",
+  "sujet": "sport",
+  "type": "article",
+  "source": "Sports Infos",
+  "date": "2027-01-02",
+  "approx": false,
+  "titre": "Tour de Ski : Linn Svahn prend la tête",
+  "resume": "La Suédoise gagne le 20 km classique avec 2,5 s d'avance sur Frida Karlsson. La veille, Klæbo a remporté le sprint et Jules Chappaz a fini 3e. La page est mise à jour au fil des courses.",
+  "url": "https://www.ski-nordique.net/tour-de-ski-2027-resultats-et-suivi-live/",
+  "visuel": {
+   "decor": "piste",
+   "objets": [
+    "skieur",
+    "medaille"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "iran-trafic-aerien",
+  "sujet": "economie",
+  "type": "article",
+  "source": "Boursorama",
+  "date": "2027-01-02",
+  "approx": false,
+  "titre": "Iran : le trafic aérien mondial très perturbé",
+  "resume": "Air France suspend Dubaï, Tel-Aviv et Beyrouth jusqu'au 4 janvier inclus. Emirates a annulé environ 90 vols samedi, et l'Irak comme Israël ont fermé leur ciel.",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/la-reprise-de-la-guerre-en-iran-perturbe-fortement-le-trafic-aerien-international-80fa59194dfdfefc0afc320e595b6be7",
+  "visuel": {
+   "decor": "ciel",
+   "objets": [
+    "avion",
+    "barriere"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "microsoft-taches-bureau",
+  "sujet": "technologie",
+  "type": "article",
+  "source": "Clubic",
+  "date": "2027-01-02",
+  "approx": false,
+  "titre": "Microsoft : le travail de bureau automatisable en août ?",
+  "resume": "Le patron de l'IA du groupe, Mustafa Suleyman, prévoit que l'IA saura faire la plupart des tâches d'un avocat ou d'un comptable d'ici août 2027. Il précise que les tâches ne sont pas des emplois.",
+  "url": "https://www.clubic.com/actualite-646450-microsoft-ia-mustafa-suleyman-taches-bureau-automatisees-aout-2027.html",
+  "visuel": {
+   "decor": "interieur",
+   "objets": [
+    "ordinateur",
+    "robot"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "ukraine-frappes-apres-treve",
+  "sujet": "geopolitique",
+  "type": "article",
+  "source": "Boursorama",
+  "date": "2027-01-02",
+  "approx": false,
+  "titre": "Ukraine : les frappes russes reprennent après la trêve",
+  "resume": "Kiev est de nouveau visée après 48 heures de trêve, que les deux camps s'accusent d'avoir violée. Une autre trêve est prévue du 6 au 8 janvier, pour le Noël orthodoxe.",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/ukraine-reprise-des-frappes-russes-apres-une-fragile-treve-du-nouvel-an-18552bb10dbdc3733ed6c892f05eacde",
+  "visuel": {
+   "decor": "ville",
+   "objets": [
+    "drapeaux",
+    "immeubles"
+   ],
+   "moment": "aube"
+  }
+ },
+ {
+  "id": "concerts-pop-culture-2027",
+  "sujet": "culture",
+  "type": "article",
+  "source": "RTBF",
+  "date": "2027-01-02",
+  "approx": true,
+  "titre": "Ghibli, Sonic : les concerts geek de 2027 en Belgique",
+  "resume": "« La Tortue rouge » en ciné-concert à Ixelles le 19 février, Sonic à l'ING Arena le 24 : la RTBF tient la liste à jour.",
+  "url": "https://www.rtbf.be/article/les-concerts-geek-et-pop-culture-a-ne-pas-manquer-en-belgique-en-2027-ghibli-sonic-seigneur-des-anneaux-11829920",
+  "visuel": {
+   "decor": "scene",
+   "objets": [
+    "tortue",
+    "guitare"
+   ],
+   "moment": "soir"
   }
  },
  {
@@ -38,41 +133,22 @@
   }
  },
  {
-  "id": "grece-reseaux-15-ans",
+  "id": "grok-5-beta",
   "sujet": "technologie",
   "type": "article",
   "source": "Clubic",
   "date": "2027-01-01",
   "approx": false,
-  "titre": "Grèce : les réseaux sociaux interdits avant 15 ans",
-  "resume": "L'interdiction s'applique depuis le 1er janvier, une première dans l'UE. Meta et TikTok s'engagent à désactiver les comptes concernés d'ici fin février.",
-  "url": "https://www.clubic.com/actualite-646441-grece-reseaux-sociaux-interdits-moins-15-ans-meta-tiktok-comptes.html",
+  "titre": "Grok 5 : la bêta est ouverte aux abonnés Ultra",
+  "resume": "L'abonnement coûte 252 euros en France, mais tu peux aussi demander un accès avec un simple compte Grok. L'ouverture aux Européens n'est pas confirmée.",
+  "url": "https://www.clubic.com/actualite-646402-grok-5-beta-abonnement-ultra-252-euros-france.html",
   "visuel": {
-   "decor": "ville",
+   "decor": "espace",
    "objets": [
-    "telephone",
-    "cadenas"
+    "puce",
+    "fusee"
    ],
-   "moment": "jour"
-  }
- },
- {
-  "id": "wall-street-fin-2026",
-  "sujet": "economie",
-  "type": "article",
-  "source": "Boursorama",
-  "date": "2027-01-01",
-  "approx": false,
-  "titre": "Wall Street finit 2026 sur quatre baisses de suite",
-  "resume": "Les doutes sur l'intelligence artificielle et la possibilité de nouvelles hausses de taux ont pesé sur la dernière séance de l'année.",
-  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-baisse-pour-la-quatrieme-seance-de-suite-bfc54c1c1f31104903684c4e0768b5c7",
-  "visuel": {
-   "decor": "ville",
-   "objets": [
-    "baisse",
-    "immeubles"
-   ],
-   "moment": "soir"
+   "moment": "nuit"
   }
  },
  {
@@ -95,79 +171,41 @@
   }
  },
  {
-  "id": "volcans-periodes-froid",
-  "sujet": "sciences",
-  "type": "article",
-  "source": "Futura",
-  "date": "2027-01-01",
-  "approx": false,
-  "titre": "Des volcans derrière des siècles de froid ?",
-  "resume": "Une équipe de Bâle a daté 51 grandes éruptions. Plus de 80 % des avancées de glaciers étudiées coïncident avec au moins l'une d'elles.",
-  "url": "https://www.futura-sciences.com/planete/actualites/geologie-ces-mysterieuses-periodes-froid-ont-parfois-dure-siecles-on-tient-enfin-explication-140574/",
-  "visuel": {
-   "decor": "montagne",
-   "objets": [
-    "volcan",
-    "glacier"
-   ],
-   "moment": "aube"
-  }
- },
- {
-  "id": "fin-treve-ukraine",
-  "sujet": "geopolitique",
-  "type": "article",
-  "source": "RTBF",
-  "date": "2027-01-01",
-  "approx": false,
-  "titre": "Ukraine : la trêve du Nouvel An est terminée",
-  "resume": "Une alerte aux missiles a été déclenchée à Kiev à la fin de la trêve.",
-  "url": "https://www.rtbf.be/article/guerre-en-ukraine-fin-de-la-treve-du-nouvel-an-alerte-aux-missiles-a-kiev-11836460",
-  "visuel": {
-   "decor": "ville",
-   "objets": [
-    "drapeaux",
-    "journal"
-   ],
-   "moment": "soir"
-  }
- },
- {
-  "id": "albums-francophones-2027",
-  "sujet": "culture",
-  "type": "article",
-  "source": "RTBF",
-  "date": "2027-01-01",
-  "approx": true,
-  "titre": "Les albums francophones attendus en 2027",
-  "resume": "Eddy de Pretto ouvre le bal le 8 janvier, Axelle Red suit le 12 mars et Loïc Nottet prépare aussi un disque. Un album français de Céline Dion est espéré, sans date officielle.",
-  "url": "https://www.rtbf.be/article/2027-en-musique-quels-sont-les-albums-francophones-a-ne-pas-manquer-cette-annee-11830046",
-  "visuel": {
-   "decor": "scene",
-   "objets": [
-    "guitare",
-    "micro"
-   ],
-   "moment": "soir"
-  }
- },
- {
-  "id": "anthropic-titres-sift",
+  "id": "grece-reseaux-15-ans",
   "sujet": "technologie",
   "type": "article",
   "source": "Clubic",
   "date": "2027-01-01",
   "approx": false,
-  "titre": "Anthropic a transmis des titres de chats par erreur",
-  "resume": "Des titres de conversations avec Claude sont partis chez Sift, une société antifraude, de juin 2024 à décembre 2026. Le contenu des échanges n'est pas concerné.",
-  "url": "https://www.clubic.com/actualite-646426-anthropic-a-transmis-par-erreur-des-titres-de-conversations-claude-a-une-societe-antifraude-pendant-deux-ans-et-demi.html",
+  "titre": "Grèce : les réseaux sociaux interdits avant 15 ans",
+  "resume": "L'interdiction s'applique depuis le 1er janvier, une première dans l'UE. Meta et TikTok s'engagent à désactiver les comptes concernés d'ici fin février.",
+  "url": "https://www.clubic.com/actualite-646441-grece-reseaux-sociaux-interdits-moins-15-ans-meta-tiktok-comptes.html",
   "visuel": {
-   "decor": "interieur",
+   "decor": "ville",
    "objets": [
-    "ordinateur",
+    "telephone",
     "cadenas"
    ],
-   "moment": "soir"
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "adn-periode-glaciaire",
+  "sujet": "sciences",
+  "type": "article",
+  "source": "RTBF",
+  "date": "2027-01-01",
+  "approx": true,
+  "titre": "ADN : des liens avec la Sibérie il y a 23 000 ans",
+  "resume": "Une femme retrouvée dans le sud-ouest de la France avait une partie de ses ancêtres en Sibérie. Le profil le plus proche vient des environs du lac Baïkal, à quelque 6 900 km.",
+  "url": "https://www.rtbf.be/article/de-recentes-analyses-adn-devoilent-des-contacts-a-longue-distance-deja-pendant-la-periode-glaciaire-11834559",
+  "visuel": {
+   "decor": "montagne",
+   "objets": [
+    "glacier",
+    "gens"
+   ],
+   "moment": "aube"
   }
  },
  {
@@ -190,79 +228,60 @@
   }
  },
  {
-  "id": "euro-25-ans",
+  "id": "wall-street-fin-2026",
   "sujet": "economie",
   "type": "article",
-  "source": "RTBF",
+  "source": "Boursorama",
   "date": "2027-01-01",
   "approx": false,
-  "titre": "L'euro en poche depuis un quart de siècle",
-  "resume": "La RTBF revient sur 25 ans de pièces et de billets en euros.",
-  "url": "https://www.rtbf.be/article/l-euro-est-dans-nos-portefeuilles-depuis-un-quart-de-siecle-11836133",
+  "titre": "Wall Street finit 2026 sur quatre baisses de suite",
+  "resume": "Les doutes sur l'intelligence artificielle et la possibilité de nouvelles hausses de taux ont pesé sur la dernière séance de l'année.",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-baisse-pour-la-quatrieme-seance-de-suite-bfc54c1c1f31104903684c4e0768b5c7",
   "visuel": {
-   "decor": "interieur",
+   "decor": "ville",
    "objets": [
-    "piece",
-    "drapeaux"
+    "baisse",
+    "immeubles"
    ],
-   "moment": "jour"
+   "moment": "soir"
   }
  },
  {
-  "id": "mayas-mercure",
+  "id": "volcans-periodes-froid",
   "sujet": "sciences",
   "type": "article",
   "source": "Futura",
   "date": "2027-01-01",
   "approx": false,
-  "titre": "Les Mayas ont laissé du mercure au fond des lacs",
-  "resume": "Plus de 2 000 ans de sédiments ont été étudiés au Yucatán. Les pics de mercure suivent l'activité maya et viendraient du cinabre, un pigment rouge.",
-  "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-sous-boue-deux-lacs-yucatan-chercheurs-decouvrent-pollution-mercure-laissee-mayas-k8p9-140522/",
+  "titre": "Des volcans derrière des siècles de froid ?",
+  "resume": "Une équipe de Bâle a daté 51 grandes éruptions. Plus de 80 % des avancées de glaciers étudiées coïncident avec au moins l'une d'elles.",
+  "url": "https://www.futura-sciences.com/planete/actualites/geologie-ces-mysterieuses-periodes-froid-ont-parfois-dure-siecles-on-tient-enfin-explication-140574/",
   "visuel": {
-   "decor": "foret",
+   "decor": "montagne",
    "objets": [
-    "goutte",
-    "microscope"
+    "volcan",
+    "glacier"
    ],
-   "moment": "jour"
+   "moment": "aube"
   }
  },
  {
-  "id": "jojo-40-ans",
-  "sujet": "culture",
-  "type": "article",
-  "source": "RTBF",
-  "date": "2027-01-01",
-  "approx": false,
-  "titre": "« JoJo's Bizarre Adventure » fête ses 40 ans",
-  "resume": "La RTBF se demande pourquoi ce manga a autant marqué la pop culture.",
-  "url": "https://www.rtbf.be/article/40-ans-de-jojo-s-bizarre-adventure-pourquoi-ce-manga-a-t-il-autant-marque-la-pop-culture-11836137",
-  "visuel": {
-   "decor": "interieur",
-   "objets": [
-    "livre",
-    "tableau"
-   ],
-   "moment": "jour"
-  }
- },
- {
-  "id": "xpeng-robots",
+  "id": "anthropic-titres-sift",
   "sujet": "technologie",
   "type": "article",
   "source": "Clubic",
   "date": "2027-01-01",
   "approx": false,
-  "titre": "XPeng voit ses robots rapporter plus que ses voitures",
-  "resume": "Le patron du constructeur chinois pense que les humanoïdes rapporteront davantage d'ici 3 à 4 ans. La production en série de son robot Iron doit commencer ce mois-ci.",
-  "url": "https://www.clubic.com/actualite-646390-xpeng-ses-robots-humanoides-bientot-plus-rentables-que-ses-voitures.html",
+  "titre": "Anthropic a transmis des titres de chats par erreur",
+  "resume": "Des titres de conversations avec Claude sont partis chez Sift, une société antifraude, de juin 2024 à décembre 2026. Le contenu des échanges n'est pas concerné.",
+  "url": "https://www.clubic.com/actualite-646426-anthropic-a-transmis-par-erreur-des-titres-de-conversations-claude-a-une-societe-antifraude-pendant-deux-ans-et-demi.html",
   "visuel": {
-   "decor": "industrie",
+   "decor": "interieur",
    "objets": [
-    "robot",
-    "voiture"
+    "ordinateur",
+    "cadenas"
    ],
-   "moment": "jour"
+   "moment": "soir"
   }
  },
  {
@@ -280,6 +299,44 @@
    "objets": [
     "skieur",
     "chrono"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "albums-francophones-2027",
+  "sujet": "culture",
+  "type": "article",
+  "source": "RTBF",
+  "date": "2027-01-01",
+  "approx": true,
+  "titre": "Les albums francophones attendus en 2027",
+  "resume": "Eddy de Pretto ouvre le bal le 8 janvier, Axelle Red suit le 12 mars et Loïc Nottet prépare aussi un disque. Un album français de Céline Dion est espéré, sans date officielle.",
+  "url": "https://www.rtbf.be/article/2027-en-musique-quels-sont-les-albums-francophones-a-ne-pas-manquer-cette-annee-11830046",
+  "visuel": {
+   "decor": "scene",
+   "objets": [
+    "guitare",
+    "micro"
+   ],
+   "moment": "soir"
+  }
+ },
+ {
+  "id": "mayas-mercure",
+  "sujet": "sciences",
+  "type": "article",
+  "source": "Futura",
+  "date": "2027-01-01",
+  "approx": false,
+  "titre": "Les Mayas ont laissé du mercure au fond des lacs",
+  "resume": "Plus de 2 000 ans de sédiments ont été étudiés au Yucatán. Les pics de mercure suivent l'activité maya et viendraient du cinabre, un pigment rouge.",
+  "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-sous-boue-deux-lacs-yucatan-chercheurs-decouvrent-pollution-mercure-laissee-mayas-k8p9-140522/",
+  "visuel": {
+   "decor": "foret",
+   "objets": [
+    "goutte",
+    "microscope"
    ],
    "moment": "jour"
   }
@@ -318,25 +375,6 @@
    "objets": [
     "cadenas",
     "puce"
-   ],
-   "moment": "nuit"
-  }
- },
- {
-  "id": "atlantique-radiotelescopes",
-  "sujet": "sciences",
-  "type": "article",
-  "source": "Futura",
-  "date": "2027-01-01",
-  "approx": false,
-  "titre": "Il y a 40 ans, on mesurait l'Atlantique qui s'ouvre",
-  "resume": "Deux radiotélescopes, en Suède et aux États-Unis, ont vu leur distance grandir de 1,7 cm par an. Leurs points de repère étaient des quasars.",
-  "url": "https://www.futura-sciences.com/planete/actualites/geologie-il-y-40-ans-radiotelescopes-detectaient-mouvements-continents-ouverture-atlantique-140602/",
-  "visuel": {
-   "decor": "mer",
-   "objets": [
-    "telescope",
-    "globe"
    ],
    "moment": "nuit"
   }
@@ -418,26 +456,6 @@
   }
  },
  {
-  "id": "gressier-vainqueur-madrid",
-  "sujet": "sport",
-  "type": "article",
-  "source": "u-Trail",
-  "date": "2026-12-31",
-  "approx": false,
-  "titre": "Jimmy Gressier gagne le 10 km de Madrid en 27 min 05 s",
-  "resume": "Il bat de 14 secondes le temps de Mohamed Katir, meilleur chrono européen sur ce parcours, trop descendant pour un record officiel. Marta García gagne chez les femmes pour la troisième fois de suite.",
-  "url": "https://www2.u-trail.com/resultat-10-km-de-madrid-san-silvestre-vallecana-2026-jimmy-gressier-simpose-en-2705-et-efface-le-chrono-de-mohamed-katir/",
-  "visuel": {
-   "decor": "route",
-   "objets": [
-    "coureur",
-    "medaille",
-    "immeubles"
-   ],
-   "moment": "nuit"
-  }
- },
- {
   "id": "marches-bilan-2026",
   "sujet": "economie",
   "type": "article",
@@ -455,25 +473,6 @@
     "piece"
    ],
    "moment": "jour"
-  }
- },
- {
-  "id": "anthropic-google-attaques",
-  "sujet": "technologie",
-  "type": "article",
-  "source": "Euronews",
-  "date": "2026-12-31",
-  "approx": false,
-  "titre": "IA : Anthropic dit avoir évité une cyberattaque",
-  "resume": "L'annonce suit le vol du code de deux modèles en test chez Google. On ne sait pas encore si les deux affaires sont liées.",
-  "url": "https://fr.euronews.com/2026/12/31/anthropic-dit-avoir-dejoue-une-cyberattaque-alors-que-google-revele-un-vol-de-code-dia",
-  "visuel": {
-   "decor": "ville",
-   "objets": [
-    "cadenas",
-    "ordinateur"
-   ],
-   "moment": "nuit"
   }
  },
  {
@@ -534,21 +533,22 @@
   }
  },
  {
-  "id": "cuba-reactions-monde",
-  "sujet": "geopolitique",
+  "id": "montagnes-gondwana",
+  "sujet": "sciences",
   "type": "article",
-  "source": "France 24",
+  "source": "Futura",
   "date": "2026-12-29",
   "approx": false,
-  "titre": "Frappes à Cuba : comment le monde réagit",
-  "resume": "L'ONU, la Chine, l'Iran et la Russie condamnent. L'UE et le Canada appellent à la retenue, tandis que la Colombie et l'Argentine soutiennent Washington.",
-  "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-frappes-donald-trump-etats-unis-cuba-condamnation-monde-appels-dialogue-onu-ue-colombie-argentin-chine-russie-iran-france-italie-espagne-bresil-canada-mexique-allemagne",
+  "titre": "Une chaîne de montagnes plus grande que l'Himalaya",
+  "resume": "Longue de plus de 6 000 km, elle s'est formée il y a environ 600 millions d'années. Des traces de strontium dans des roches marines ont permis d'en estimer la taille.",
+  "url": "https://www.futura-sciences.com/planete/actualites/geologie-geologues-retrouvent-traces-chaine-montagnes-plus-grande-himalaya-reconstituent-ce-pourrait-etre-plus-imposante-histoire-terre-140575/",
   "visuel": {
-   "decor": "ville",
+   "decor": "montagne",
    "objets": [
     "globe",
-    "drapeaux"
-   ]
+    "microscope"
+   ],
+   "moment": "soir"
   }
  },
  {
