@@ -1,59 +1,211 @@
 [
  {
-  "id": "nsa-chiffrement",
-  "sujet": "technologie",
-  "type": "article",
-  "source": "Futura",
-  "date": "2027-01-01",
-  "approx": false,
-  "titre": "Chiffrement : la NSA liste les systèmes à remplacer",
-  "resume": "Plusieurs algorithmes très répandus, dont ECDH P-256 et Ed25519, sont à abandonner en premier. L'article détaille le calendrier et les remplaçants conseillés.",
-  "url": "https://www.futura-sciences.com/tech/actualites/cryptographie-course-montre-lancee-nsa-revele-systemes-chiffrement-remplacer-face-progres-ia-140639/",
-  "visuel": {
-   "decor": "interieur",
-   "objets": [
-    "cadenas",
-    "puce"
-   ],
-   "moment": "nuit"
-  }
- },
- {
-  "id": "nys-forfait-baal",
-  "sujet": "sport",
-  "type": "article",
-  "source": "RTBF",
-  "date": "2027-01-01",
-  "approx": true,
-  "titre": "Cyclo-cross : Thibau Nys, malade, renonce à Baal",
-  "resume": "Il laisse Van der Poel et Van Aert se disputer le Grand Prix Sven Nys de ce 1er janvier. Nys avait déjà abandonné mardi à Besançon.",
-  "url": "https://www.rtbf.be/article/un-rival-de-moins-pour-van-der-poel-et-van-aert-thibau-nys-malade-renonce-au-cyclocross-de-baal-11836362",
-  "visuel": {
-   "decor": "sentier",
-   "objets": [
-    "velo",
-    "barriere"
-   ],
-   "moment": "jour"
-  }
- },
- {
-  "id": "treve-violations-kiev",
+  "id": "iran-frappes-janvier",
   "sujet": "geopolitique",
   "type": "article",
-  "source": "France Info",
-  "date": "2027-01-01",
-  "approx": true,
-  "titre": "Ukraine : Kiev dénonce des violations de la trêve",
-  "resume": "L'armée ukrainienne accuse Moscou d'avoir tué au moins six personnes malgré la trêve du Nouvel An.",
-  "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/au-moins-trois-personnes-tuees-lors-de-violations-par-moscou-de-la-treve-de-nouvel-an-selon-kiev_8352242.html",
+  "source": "Boursorama",
+  "date": "2027-01-02",
+  "approx": false,
+  "titre": "Iran : nouvelles frappes des États-Unis et d'Israël",
+  "resume": "Le guide suprême Mojtaba Khamenei figurait parmi les cibles, selon des sources citées par Reuters. Son sort n'est pas confirmé, et Téhéran menace les terminaux pétroliers du Golfe.",
+  "url": "https://www.boursorama.com/actualite-economique/actualites/les-etats-unis-et-israel-frappent-l-iran-dans-une-escalade-majeure-de-la-guerre-vieille-de-dix-mois-0af6316b1cd751f84bf81dad0d8e18f0",
   "visuel": {
    "decor": "ville",
    "objets": [
     "journal",
     "drapeaux"
    ],
+   "moment": "nuit"
+  }
+ },
+ {
+  "id": "snow-trail-valberg",
+  "sujet": "sport",
+  "type": "article",
+  "source": "u-Trail",
+  "date": "2027-01-02",
+  "approx": false,
+  "titre": "Snow Trail de Valberg : 236 coureurs sous la neige",
+  "resume": "Cette course de nuit s'est tenue le 1er janvier à 1 700 m d'altitude. Sébastien Poesy et Juliette Pioch gagnent le 9,3 km, selon les premiers résultats.",
+  "url": "https://www2.u-trail.com/le-snow-trail-de-valberg-sest-couru-dans-des-conditions-dantesques-resultats/",
+  "visuel": {
+   "decor": "montagne",
+   "objets": [
+    "coureur",
+    "barriere"
+   ],
+   "moment": "nuit"
+  }
+ },
+ {
+  "id": "grece-reseaux-15-ans",
+  "sujet": "technologie",
+  "type": "article",
+  "source": "Clubic",
+  "date": "2027-01-01",
+  "approx": false,
+  "titre": "Grèce : les réseaux sociaux interdits avant 15 ans",
+  "resume": "L'interdiction s'applique depuis le 1er janvier, une première dans l'UE. Meta et TikTok s'engagent à désactiver les comptes concernés d'ici fin février.",
+  "url": "https://www.clubic.com/actualite-646441-grece-reseaux-sociaux-interdits-moins-15-ans-meta-tiktok-comptes.html",
+  "visuel": {
+   "decor": "ville",
+   "objets": [
+    "telephone",
+    "cadenas"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "wall-street-fin-2026",
+  "sujet": "economie",
+  "type": "article",
+  "source": "Boursorama",
+  "date": "2027-01-01",
+  "approx": false,
+  "titre": "Wall Street finit 2026 sur quatre baisses de suite",
+  "resume": "Les doutes sur l'intelligence artificielle et la possibilité de nouvelles hausses de taux ont pesé sur la dernière séance de l'année.",
+  "url": "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-baisse-pour-la-quatrieme-seance-de-suite-bfc54c1c1f31104903684c4e0768b5c7",
+  "visuel": {
+   "decor": "ville",
+   "objets": [
+    "baisse",
+    "immeubles"
+   ],
+   "moment": "soir"
+  }
+ },
+ {
+  "id": "baal-van-der-poel",
+  "sujet": "sport",
+  "type": "article",
+  "source": "RTBF",
+  "date": "2027-01-01",
+  "approx": false,
+  "titre": "Cyclo-cross : Van der Poel gagne à Baal",
+  "resume": "Il mène de bout en bout et signe sa 28e victoire d'affilée. Van Aert, retardé par une crevaison et une chute, finit 5e.",
+  "url": "https://www.rtbf.be/article/trophee-sven-nys-mathieu-van-der-poel-sans-pitie-dans-la-boue-wout-van-aert-ralenti-par-la-poisse-11836398",
+  "visuel": {
+   "decor": "sentier",
+   "objets": [
+    "velo",
+    "medaille"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "volcans-periodes-froid",
+  "sujet": "sciences",
+  "type": "article",
+  "source": "Futura",
+  "date": "2027-01-01",
+  "approx": false,
+  "titre": "Des volcans derrière des siècles de froid ?",
+  "resume": "Une équipe de Bâle a daté 51 grandes éruptions. Plus de 80 % des avancées de glaciers étudiées coïncident avec au moins l'une d'elles.",
+  "url": "https://www.futura-sciences.com/planete/actualites/geologie-ces-mysterieuses-periodes-froid-ont-parfois-dure-siecles-on-tient-enfin-explication-140574/",
+  "visuel": {
+   "decor": "montagne",
+   "objets": [
+    "volcan",
+    "glacier"
+   ],
    "moment": "aube"
+  }
+ },
+ {
+  "id": "fin-treve-ukraine",
+  "sujet": "geopolitique",
+  "type": "article",
+  "source": "RTBF",
+  "date": "2027-01-01",
+  "approx": false,
+  "titre": "Ukraine : la trêve du Nouvel An est terminée",
+  "resume": "Une alerte aux missiles a été déclenchée à Kiev à la fin de la trêve.",
+  "url": "https://www.rtbf.be/article/guerre-en-ukraine-fin-de-la-treve-du-nouvel-an-alerte-aux-missiles-a-kiev-11836460",
+  "visuel": {
+   "decor": "ville",
+   "objets": [
+    "drapeaux",
+    "journal"
+   ],
+   "moment": "soir"
+  }
+ },
+ {
+  "id": "albums-francophones-2027",
+  "sujet": "culture",
+  "type": "article",
+  "source": "RTBF",
+  "date": "2027-01-01",
+  "approx": true,
+  "titre": "Les albums francophones attendus en 2027",
+  "resume": "Eddy de Pretto ouvre le bal le 8 janvier, Axelle Red suit le 12 mars et Loïc Nottet prépare aussi un disque. Un album français de Céline Dion est espéré, sans date officielle.",
+  "url": "https://www.rtbf.be/article/2027-en-musique-quels-sont-les-albums-francophones-a-ne-pas-manquer-cette-annee-11830046",
+  "visuel": {
+   "decor": "scene",
+   "objets": [
+    "guitare",
+    "micro"
+   ],
+   "moment": "soir"
+  }
+ },
+ {
+  "id": "anthropic-titres-sift",
+  "sujet": "technologie",
+  "type": "article",
+  "source": "Clubic",
+  "date": "2027-01-01",
+  "approx": false,
+  "titre": "Anthropic a transmis des titres de chats par erreur",
+  "resume": "Des titres de conversations avec Claude sont partis chez Sift, une société antifraude, de juin 2024 à décembre 2026. Le contenu des échanges n'est pas concerné.",
+  "url": "https://www.clubic.com/actualite-646426-anthropic-a-transmis-par-erreur-des-titres-de-conversations-claude-a-une-societe-antifraude-pendant-deux-ans-et-demi.html",
+  "visuel": {
+   "decor": "interieur",
+   "objets": [
+    "ordinateur",
+    "cadenas"
+   ],
+   "moment": "soir"
+  }
+ },
+ {
+  "id": "defi-courir-2027",
+  "sujet": "sport",
+  "type": "article",
+  "source": "u-Trail",
+  "date": "2027-01-01",
+  "approx": false,
+  "titre": "Courir chaque jour en 2027 : bonne idée ?",
+  "resume": "Clemquicourt lance le défi d'au moins 1 km par jour. u-Trail y voit un risque de blessures de surcharge et rappelle l'importance du repos.",
+  "url": "https://www2.u-trail.com/bonne-resolution-clemquicourt-lance-le-defi-de-courir-tous-les-jours-en-2027-pourquoi-cest-une-mauvaise-idee/",
+  "visuel": {
+   "decor": "route",
+   "objets": [
+    "coureur",
+    "chrono"
+   ],
+   "moment": "aube"
+  }
+ },
+ {
+  "id": "euro-25-ans",
+  "sujet": "economie",
+  "type": "article",
+  "source": "RTBF",
+  "date": "2027-01-01",
+  "approx": false,
+  "titre": "L'euro en poche depuis un quart de siècle",
+  "resume": "La RTBF revient sur 25 ans de pièces et de billets en euros.",
+  "url": "https://www.rtbf.be/article/l-euro-est-dans-nos-portefeuilles-depuis-un-quart-de-siecle-11836133",
+  "visuel": {
+   "decor": "interieur",
+   "objets": [
+    "piece",
+    "drapeaux"
+   ],
+   "moment": "jour"
   }
  },
  {
@@ -71,6 +223,63 @@
    "objets": [
     "goutte",
     "microscope"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "jojo-40-ans",
+  "sujet": "culture",
+  "type": "article",
+  "source": "RTBF",
+  "date": "2027-01-01",
+  "approx": false,
+  "titre": "« JoJo's Bizarre Adventure » fête ses 40 ans",
+  "resume": "La RTBF se demande pourquoi ce manga a autant marqué la pop culture.",
+  "url": "https://www.rtbf.be/article/40-ans-de-jojo-s-bizarre-adventure-pourquoi-ce-manga-a-t-il-autant-marque-la-pop-culture-11836137",
+  "visuel": {
+   "decor": "interieur",
+   "objets": [
+    "livre",
+    "tableau"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "xpeng-robots",
+  "sujet": "technologie",
+  "type": "article",
+  "source": "Clubic",
+  "date": "2027-01-01",
+  "approx": false,
+  "titre": "XPeng voit ses robots rapporter plus que ses voitures",
+  "resume": "Le patron du constructeur chinois pense que les humanoïdes rapporteront davantage d'ici 3 à 4 ans. La production en série de son robot Iron doit commencer ce mois-ci.",
+  "url": "https://www.clubic.com/actualite-646390-xpeng-ses-robots-humanoides-bientot-plus-rentables-que-ses-voitures.html",
+  "visuel": {
+   "decor": "industrie",
+   "objets": [
+    "robot",
+    "voiture"
+   ],
+   "moment": "jour"
+  }
+ },
+ {
+  "id": "ski-classiques-janvier",
+  "sujet": "sport",
+  "type": "article",
+  "source": "Top Ski News",
+  "date": "2027-01-01",
+  "approx": false,
+  "titre": "Ski : 27 courses au programme de janvier",
+  "resume": "Adelboden, Wengen et Kitzbühel restent au calendrier, 60 ans après la première Coupe du monde. Federica Brignone fera ses adieux le 17 janvier à Cortina.",
+  "url": "https://topskinews.com/en-janvier-sur-les-pistes-de-coupe-du-monde-60-ans-apres-les-classiques/",
+  "visuel": {
+   "decor": "piste",
+   "objets": [
+    "skieur",
+    "chrono"
    ],
    "moment": "jour"
   }
@@ -95,22 +304,41 @@
   }
  },
  {
-  "id": "xpeng-robots",
+  "id": "nsa-chiffrement",
   "sujet": "technologie",
   "type": "article",
-  "source": "Clubic",
+  "source": "Futura",
   "date": "2027-01-01",
   "approx": false,
-  "titre": "XPeng voit ses robots rapporter plus que ses voitures",
-  "resume": "Le patron du constructeur chinois pense que les humanoïdes rapporteront davantage d'ici 3 à 4 ans. La production en série de son robot Iron doit commencer ce mois-ci.",
-  "url": "https://www.clubic.com/actualite-646390-xpeng-ses-robots-humanoides-bientot-plus-rentables-que-ses-voitures.html",
+  "titre": "Chiffrement : la NSA liste les systèmes à remplacer",
+  "resume": "Plusieurs algorithmes très répandus, dont ECDH P-256 et Ed25519, sont à abandonner en premier. L'article détaille le calendrier et les remplaçants conseillés.",
+  "url": "https://www.futura-sciences.com/tech/actualites/cryptographie-course-montre-lancee-nsa-revele-systemes-chiffrement-remplacer-face-progres-ia-140639/",
   "visuel": {
-   "decor": "industrie",
+   "decor": "interieur",
    "objets": [
-    "robot",
-    "voiture"
+    "cadenas",
+    "puce"
    ],
-   "moment": "jour"
+   "moment": "nuit"
+  }
+ },
+ {
+  "id": "atlantique-radiotelescopes",
+  "sujet": "sciences",
+  "type": "article",
+  "source": "Futura",
+  "date": "2027-01-01",
+  "approx": false,
+  "titre": "Il y a 40 ans, on mesurait l'Atlantique qui s'ouvre",
+  "resume": "Deux radiotélescopes, en Suède et aux États-Unis, ont vu leur distance grandir de 1,7 cm par an. Leurs points de repère étaient des quasars.",
+  "url": "https://www.futura-sciences.com/planete/actualites/geologie-il-y-40-ans-radiotelescopes-detectaient-mouvements-continents-ouverture-atlantique-140602/",
+  "visuel": {
+   "decor": "mer",
+   "objets": [
+    "telescope",
+    "globe"
+   ],
+   "moment": "nuit"
   }
  },
  {
@@ -128,25 +356,6 @@
    "objets": [
     "coureur",
     "soleilnuage"
-   ],
-   "moment": "soir"
-  }
- },
- {
-  "id": "albums-francophones-2027",
-  "sujet": "culture",
-  "type": "article",
-  "source": "RTBF",
-  "date": "2027-01-01",
-  "approx": true,
-  "titre": "Les albums francophones attendus en 2027",
-  "resume": "Eddy de Pretto ouvre le bal le 8 janvier, Axelle Red suit le 12 mars et Loïc Nottet prépare aussi un disque. Un album français de Céline Dion est espéré, sans date officielle.",
-  "url": "https://www.rtbf.be/article/2027-en-musique-quels-sont-les-albums-francophones-a-ne-pas-manquer-cette-annee-11830046",
-  "visuel": {
-   "decor": "scene",
-   "objets": [
-    "guitare",
-    "micro"
    ],
    "moment": "soir"
   }
@@ -190,21 +399,20 @@
   }
  },
  {
-  "id": "firefox-dma",
-  "sujet": "technologie",
+  "id": "culture-dix-rendez-vous-2027",
+  "sujet": "culture",
   "type": "article",
-  "source": "Clubic",
+  "source": "France Info",
   "date": "2026-12-31",
-  "approx": false,
-  "titre": "Firefox gagne 8 millions d'utilisateurs grâce au DMA",
-  "resume": "C'est le chiffre avancé par le patron de Mozilla. L'entreprise dépend toujours des moteurs de recherche, qui lui ont versé 545 millions de dollars en 2025.",
-  "url": "https://www.clubic.com/actualite-646330-firefox-8-millions-utilisateurs-dma-mozilla-argent-google.html",
+  "approx": true,
+  "titre": "Dix rendez-vous culturels attendus en 2027",
+  "resume": "La tournée d'Oasis, un nouveau « Star Wars », une exposition Billie Holiday : France Info a fait sa sélection.",
+  "url": "https://www.franceinfo.fr/culture/tournee-oasis-nouveau-star-wars-exposition-billie-holiday-dix-evenements-culturels-attendus-en-2027_8341667.html",
   "visuel": {
    "decor": "interieur",
    "objets": [
-    "ordinateur",
-    "hausse",
-    "globe"
+    "tableau",
+    "cinema"
    ],
    "moment": "jour"
   }
@@ -227,25 +435,6 @@
     "immeubles"
    ],
    "moment": "nuit"
-  }
- },
- {
-  "id": "culture-dix-rendez-vous-2027",
-  "sujet": "culture",
-  "type": "article",
-  "source": "France Info",
-  "date": "2026-12-31",
-  "approx": true,
-  "titre": "Dix rendez-vous culturels attendus en 2027",
-  "resume": "La tournée d'Oasis, un nouveau « Star Wars », une exposition Billie Holiday : France Info a fait sa sélection.",
-  "url": "https://www.franceinfo.fr/culture/tournee-oasis-nouveau-star-wars-exposition-billie-holiday-dix-evenements-culturels-attendus-en-2027_8341667.html",
-  "visuel": {
-   "decor": "interieur",
-   "objets": [
-    "tableau",
-    "cinema"
-   ],
-   "moment": "jour"
   }
  },
  {
@@ -288,44 +477,6 @@
   }
  },
  {
-  "id": "pepins-champagne",
-  "sujet": "sciences",
-  "type": "article",
-  "source": "Futura",
-  "date": "2026-12-31",
-  "approx": false,
-  "titre": "Des pépins de raisin racontent l'avant-champagne",
-  "resume": "L'étude de 572 pépins trouvés à Reims et Troyes montre l'arrivée de vignes adaptées au froid, un peu plus de deux siècles avant l'invention du champagne.",
-  "url": "https://www.futura-sciences.com/sciences/actualites/histoire-deux-siecles-avant-invention-champagne-quelque-chose-change-vignoble-chercheurs-retrouvent-trace-pepins-raisin-140606/",
-  "visuel": {
-   "decor": "champ",
-   "objets": [
-    "microscope",
-    "arbre"
-   ],
-   "moment": "soir"
-  }
- },
- {
-  "id": "trump-iran-frappes",
-  "sujet": "geopolitique",
-  "type": "article",
-  "source": "Euronews",
-  "date": "2026-12-31",
-  "approx": false,
-  "titre": "Iran : Trump envisagerait de nouvelles frappes",
-  "resume": "Selon des médias américains, il a réuni son équipe de sécurité nationale mercredi. Un responsable cité par Axios assure qu'aucune décision n'est prise.",
-  "url": "https://fr.euronews.com/2026/12/31/trump-envisagerait-de-nouvelles-frappes-militaires-contre-liran-selon-les-medias-americain",
-  "visuel": {
-   "decor": "interieur",
-   "objets": [
-    "journal",
-    "drapeaux"
-   ],
-   "moment": "nuit"
-  }
- },
- {
   "id": "series-janvier-2027",
   "sujet": "culture",
   "type": "article",
@@ -342,64 +493,6 @@
     "ordinateur"
    ],
    "moment": "soir"
-  }
- },
- {
-  "id": "van-aert-diegem",
-  "sujet": "sport",
-  "type": "article",
-  "source": "RTBF",
-  "date": "2026-12-30",
-  "approx": false,
-  "titre": "Cyclo-cross : Wout van Aert s'impose à Diegem",
-  "resume": "Le Belge remporte la 50e édition du Superprestige de Diegem. Chez les femmes, la victoire revient à Lucinda Brand.",
-  "url": "https://www.rtbf.be/article/superprestige-de-diegem-lucinda-brand-s-impose-apres-un-cavalier-seul-11835990",
-  "visuel": {
-   "decor": "sentier",
-   "objets": [
-    "velo",
-    "gens"
-   ],
-   "moment": "nuit"
-  }
- },
- {
-  "id": "hubble-etoile-atmosphere",
-  "sujet": "sciences",
-  "type": "article",
-  "source": "Futura",
-  "date": "2026-12-30",
-  "approx": false,
-  "titre": "Une étoile siphonne l'atmosphère de sa planète",
-  "resume": "À 140 années-lumière, Hubble a repéré de l'hydrogène qui file d'une planète vers son étoile. Les auteurs y voient le premier exemple connu de ce type d'interaction magnétique.",
-  "url": "https://www.futura-sciences.com/sciences/actualites/exoplanetes-140-annees-lumiere-hubble-detecte-signes-phenomene-inedit-etoile-train-siphonner-atmosphere-planete-140556/",
-  "visuel": {
-   "decor": "espace",
-   "objets": [
-    "telescope",
-    "globe"
-   ],
-   "moment": "nuit"
-  }
- },
- {
-  "id": "ia-congres-fevrier",
-  "sujet": "technologie",
-  "type": "article",
-  "source": "Clubic",
-  "date": "2026-12-30",
-  "approx": false,
-  "titre": "IA : cinq patrons attendus au Congrès américain",
-  "resume": "Musk, Altman, Zuckerberg, Pichai et Amodei doivent répondre le 9 février aux questions d'une commission de la Chambre sur la sécurité de l'IA.",
-  "url": "https://www.clubic.com/actualite-646168-patrons-ia-congres-americain-audition-9-fevrier-musk-altman-zuckerberg.html",
-  "visuel": {
-   "decor": "interieur",
-   "objets": [
-    "parlement",
-    "robot",
-    "micro"
-   ],
-   "moment": "jour"
   }
  },
  {
@@ -422,25 +515,6 @@
   }
  },
  {
-  "id": "odermatt-shiffrin-impasse",
-  "sujet": "sport",
-  "type": "article",
-  "source": "Top Ski News",
-  "date": "2026-12-30",
-  "approx": false,
-  "titre": "Ski : Odermatt et Shiffrin font l'impasse",
-  "resume": "Odermatt saute le géant de Kranjska Gora le 2 janvier pour préparer Adelboden. Shiffrin renonce au slalom de Flachau, après sa 111e victoire en Coupe du monde à Gosau.",
-  "url": "https://topskinews.com/odermatt-et-shiffrin-lart-de-limpasse/",
-  "visuel": {
-   "decor": "montagne",
-   "objets": [
-    "skieur",
-    "barriere"
-   ],
-   "moment": "aube"
-  }
- },
- {
   "id": "cinema-entrees-2026",
   "sujet": "culture",
   "type": "article",
@@ -457,83 +531,6 @@
     "gens"
    ],
    "moment": "nuit"
-  }
- },
- {
-  "id": "inflation-ue-2027",
-  "sujet": "economie",
-  "type": "article",
-  "source": "Euronews",
-  "date": "2026-12-30",
-  "approx": false,
-  "titre": "Inflation 2027 : Pologne et Roumanie en tête de l'UE",
-  "resume": "La Commission européenne prévoit 3,2 % d'inflation dans l'UE en 2027, surtout à cause de l'énergie. Tu y trouves les écarts entre pays, de 2,3 % en Finlande à 4,4 % en Pologne et en Roumanie.",
-  "url": "https://fr.euronews.com/2026/12/30/en-2027-la-pologne-et-la-roumanie-auront-linflation-la-plus-forte-de-lue",
-  "visuel": {
-   "decor": "ville",
-   "objets": [
-    "hausse",
-    "piece"
-   ],
-   "moment": "jour"
-  }
- },
- {
-  "id": "concert-vienne-2027",
-  "sujet": "culture",
-  "type": "article",
-  "source": "RTBF",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Concert du Nouvel An : Vienne met Chaminade à l'honneur",
-  "resume": "Tugan Sokhiev dirige pour la première fois ce rendez-vous, avec une œuvre de Cécile Chaminade parmi les Strauss. Rediffusion ce 1er janvier à 20 h 35 sur La Trois.",
-  "url": "https://www.rtbf.be/article/concert-du-nouvel-an-2027-a-vienne-tugan-sokhiev-a-la-baguette-cecile-chaminade-parmi-les-strauss-11835538",
-  "visuel": {
-   "decor": "scene",
-   "objets": [
-    "gens",
-    "fleur"
-   ],
-   "moment": "jour"
-  }
- },
- {
-  "id": "tranchand-merrell",
-  "sujet": "sport",
-  "type": "article",
-  "source": "u-Trail",
-  "date": "2026-12-29",
-  "approx": false,
-  "titre": "Trail : Frédéric Tranchand quitte Merrell",
-  "resume": "Le champion du monde 2025 de trail court s'en va après deux saisons, marquées aussi par un titre européen et une victoire sur l'OCC. Son prochain sponsor n'est pas connu.",
-  "url": "https://www2.u-trail.com/le-champion-du-monde-de-trail-court-frederic-tranchand-quitte-merrell-apres-deux-saisons-exceptionnelles/",
-  "visuel": {
-   "decor": "sentier",
-   "objets": [
-    "coureur",
-    "medaille"
-   ],
-   "moment": "aube"
-  }
- },
- {
-  "id": "annee-tech-2027",
-  "sujet": "technologie",
-  "type": "article",
-  "source": "RTBF",
-  "date": "2026-12-29",
-  "approx": true,
-  "titre": "iPhone, GTA VI Online, prix : l'année tech 2027",
-  "resume": "L'iPhone fête ses 20 ans et GTA VI attend son mode en ligne. Le cabinet IDC prévoit des smartphones, tablettes et PC 10 à 30 % plus chers.",
-  "url": "https://www.rtbf.be/article/les-20-ans-de-l-iphone-gta-vi-online-et-des-appareils-toujours-plus-chers-de-quoi-sera-faite-l-annee-tech-2027-11835693",
-  "visuel": {
-   "decor": "ville",
-   "objets": [
-    "telephone",
-    "hausse",
-    "puce"
-   ],
-   "moment": "soir"
   }
  },
  {
